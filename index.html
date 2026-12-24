@@ -732,15 +732,14 @@
   </div>
 
   <div class="modes" style="margin-top:48px;" id="modeChips">
-    <div class="mode-chip active" data-mode="0">MEET</div>
-    <div class="mode-chip" data-mode="1">CHAT</div>
-    <div class="mode-chip" data-mode="2">TALK</div>
+    <div class="mode-chip active" data-mode="0">Quick chat</div>
+    <div class="mode-chip" data-mode="1">Long talk</div>
+    <div class="mode-chip" data-mode="2">Lecture, meeting</div>
   </div>
   <div class="mode-desc">
     <div class="mode-desc-text visible" id="modeDesc">
-      For meetings, lectures, and talks.<br>
-      High-precision, context-aware engine.<br>
-      Best in quiet rooms and conferences.
+      Questions and short answers, any accent: buying a ticket, the pharmacy, the checkout.<br>
+      Translation in 2–3 s
     </div>
   </div>
 </section>
@@ -751,12 +750,12 @@
   <br><br>
   <div class="two-col reveal">
     <div class="problem-card" data-label="⚠ THE PROBLEM">
-      <h3>Industrial Noise Kills Communication</h3>
-      <p>Heavy machinery, ambient hum, and crowded factory floors make team communication nearly impossible. Standard translation apps fail — their microphone configs can't isolate voice, and sentence-by-sentence delays are unacceptable on the production floor.</p>
+      <h3>You Hear Every Word. You Miss the Meaning.</h3>
+      <p>The doctor explains your treatment. Your manager walks through the new schedule. Your child's teacher talks about school. You nod, catch a few words, and hope to figure out the rest later. Typing into a translator mid-conversation isn't an option, and asking people to repeat themselves gets old fast.</p>
     </div>
     <div class="solution-card" data-label="✦ THE SOLUTION">
-      <h3>A Two-Phase Audio Pipeline</h3>
-      <p>Quiet Translator uses forced microphone routing and an Environment Noise Filter to cut through background interference. Speak into the main mic, get translated audio directly in your earpiece — without distracting the people around you.</p>
+      <h3>Translation Straight Into Your Earbud</h3>
+      <p>Start Quiet Translator, put the phone in your pocket, and listen. The app hears the speaker and plays the translation in your earbud, with the text on screen if you want to check a word. No typing, no passing the phone around.</p>
     </div>
   </div>
 </section>
@@ -768,18 +767,18 @@
   <div class="features-grid reveal">
     <div class="feature-card">
       <span class="feature-icon">🔊</span>
-      <div class="feature-title">3 Noise Environment Modes</div>
-      <div class="feature-desc">Quiet / Normal / Noisy. Each mode tunes pause suppression and audio sensitivity to match your exact environment.</div>
+      <div class="feature-title">Hands-Free, Screen Off</div>
+      <div class="feature-desc">Start it, lock the phone, put it away. The translation keeps playing in your earbud while you look at the person, not the screen.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🎧</span>
-      <div class="feature-title">Bluetooth Headset Support</div>
-      <div class="feature-desc">Speak into the phone mic, hear the translation in your earpiece. Translation stays private — no speaker blasting in crowded rooms.</div>
+      <div class="feature-title">Works With Your Earbuds</div>
+      <div class="feature-desc">AirPods or any Bluetooth earbuds. Only you hear the translation, so nobody around you is disturbed.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">⚡</span>
-      <div class="feature-title">Real-Time Streaming</div>
-      <div class="feature-desc">WebSocket-based audio pipeline. Translation appears word-by-word as you speak — no waiting for full sentences.</div>
+      <div class="feature-title">Keeps Up With the Speaker</div>
+      <div class="feature-desc">In Quick chat and Long talk, the translation comes a few seconds after each phrase. For lectures and meetings, the app waits for longer blocks to translate more accurately.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🌐</span>
@@ -788,8 +787,8 @@
     </div>
     <div class="feature-card">
       <span class="feature-icon">🛸</span>
-      <div class="feature-title">Mode Chips</div>
-      <div class="feature-desc">MEET / CHAT / TALK — each chip stores your preferred audio settings for different situations. One tap to switch.</div>
+      <div class="feature-title">Three Modes for Real Situations</div>
+      <div class="feature-desc">Quick chat for questions and answers, Long talk when someone explains something at length, and a separate mode for lectures and meetings. One tap to switch.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🔒</span>
@@ -834,7 +833,7 @@
     </div>
     <div class="tech-item">
       <div class="tech-dot"></div>
-      <div><div class="tech-name">Real-Time Streaming</div><div class="tech-role">Word-by-word, zero delay</div></div>
+      <div><div class="tech-name">Phrase-by-Phrase Translation</div><div class="tech-role">A few seconds behind the speaker</div></div>
     </div>
     <div class="tech-item">
       <div class="tech-dot"></div>
@@ -996,7 +995,7 @@ const observer = new IntersectionObserver(entries => {
 reveals.forEach(r => observer.observe(r));
 
 // Mode chips with descriptions
-const modeData = [["For meetings, lectures, and talks.", "High-precision, context-aware engine.", "Best in quiet rooms and conferences."], ["For quick exchanges and short phrases.", "Low-latency live streaming.", "Shops, counters, on the move."], ["For live, back-and-forth conversation.", "Multi-speaker, real-time diarization.", "Captures every speaker as they talk."]];
+const modeData = [["Questions and short answers, any accent: buying a ticket, the pharmacy, the checkout.", "Translation in 2–3 s"], ["When someone explains or tells you something at length: a doctor, a colleague, instructions at work. Several people are fine too.", "As they speak, 3–5 s"], ["One person speaks for a long time: a lecture, a meeting, a sermon. The most accurate translation.", "In blocks, every 10–30 s"]];
 
 const chips = document.querySelectorAll('.mode-chip');
 const descEl = document.getElementById('modeDesc');

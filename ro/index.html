@@ -733,15 +733,14 @@
   </div>
 
   <div class="modes" style="margin-top:48px;" id="modeChips">
-    <div class="mode-chip active" data-mode="0">MEET</div>
-    <div class="mode-chip" data-mode="1">CHAT</div>
-    <div class="mode-chip" data-mode="2">TALK</div>
+    <div class="mode-chip active" data-mode="0">Discuție scurtă</div>
+    <div class="mode-chip" data-mode="1">Discuție lungă</div>
+    <div class="mode-chip" data-mode="2">Curs, ședință</div>
   </div>
   <div class="mode-desc">
     <div class="mode-desc-text visible" id="modeDesc">
-      Pentru ședințe, cursuri și prezentări.<br>
-      Cel mai precis mod, înțelege contextul.<br>
-      Cel mai bun în săli liniștite și la conferințe.
+      Întrebări și răspunsuri scurte, orice accent: un bilet, farmacia, casa de marcat.<br>
+      Traducere în 2–3 s
     </div>
   </div>
 </section>
@@ -752,12 +751,12 @@
   <br><br>
   <div class="two-col reveal">
     <div class="problem-card" data-label="⚠ PROBLEMA">
-      <h3>În atâta zgomot nu se mai aude nimeni</h3>
-      <p>Utilaje grele, zumzet continuu, hale aglomerate: în asemenea condiții echipa abia se mai poate înțelege. Aplicațiile obișnuite de traducere nu fac față. Nu pot separa vocea de zgomot, iar în producție nimeni nu are timp să aștepte sfârșitul fiecărei fraze.</p>
+      <h3>Auzi fiecare cuvânt, dar îți scapă sensul</h3>
+      <p>Medicul îți explică tratamentul. Șeful prezintă noul program. Profesoara îți vorbește despre copilul tău. Dai din cap, prinzi câteva cuvinte și speri să înțelegi restul mai târziu. Să scrii într-un traducător în mijlocul conversației nu se poate, iar să ceri mereu să ți se repete obosește repede.</p>
     </div>
     <div class="solution-card" data-label="✦ SOLUȚIA">
-      <h3>Procesare audio în două etape</h3>
-      <p>Quiet Translator alege singur microfonul potrivit și filtrează zgomotul de fundal. Vorbește în microfonul principal, iar traducerea o auzi în cască, fără să-i deranjezi pe cei din jur.</p>
+      <h3>Traducerea direct în cască</h3>
+      <p>Pornește Quiet Translator, pune telefonul în buzunar și ascultă. Aplicația îl aude pe cel care vorbește și îți spune traducerea la ureche, cu textul pe ecran dacă vrei să verifici un cuvânt. Fără să scrii și fără să dai telefonul din mână în mână.</p>
     </div>
   </div>
 </section>
@@ -769,18 +768,18 @@
   <div class="features-grid reveal">
     <div class="feature-card">
       <span class="feature-icon">🔊</span>
-      <div class="feature-title">3 moduri pentru zgomot</div>
-      <div class="feature-desc">Liniște / Normal / Zgomot. Fiecare mod potrivește sensibilitatea microfonului și pauzele dintre fraze cu locul în care ești.</div>
+      <div class="feature-title">Mâini libere, ecran stins</div>
+      <div class="feature-desc">Pornește aplicația, blochează telefonul și pune-l deoparte. Traducerea se aude în continuare în cască, iar tu te uiți la om, nu la ecran.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🎧</span>
-      <div class="feature-title">Căști Bluetooth</div>
-      <div class="feature-desc">Vorbește în microfonul telefonului și ascultă traducerea în cască. O auzi doar tu, fără să pornești difuzorul în fața tuturor.</div>
+      <div class="feature-title">Merge cu căștile tale</div>
+      <div class="feature-desc">AirPods sau orice căști Bluetooth. Doar tu auzi traducerea, așa că nu deranjezi pe nimeni.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">⚡</span>
-      <div class="feature-title">Traducere pe loc</div>
-      <div class="feature-desc">Sunetul circulă fără pauze, iar traducerea apare cuvânt cu cuvânt, cât timp cineva vorbește. Nu trebuie să aștepți sfârșitul frazei.</div>
+      <div class="feature-title">Ține pasul cu vorbitorul</div>
+      <div class="feature-desc">În „Discuție scurtă” și „Discuție lungă”, traducerea vine la câteva secunde după fiecare frază. La cursuri și ședințe, aplicația așteaptă fragmente mai lungi ca să traducă mai precis.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🌐</span>
@@ -789,8 +788,8 @@
     </div>
     <div class="feature-card">
       <span class="feature-icon">🛸</span>
-      <div class="feature-title">Butoane de mod</div>
-      <div class="feature-desc">MEET / CHAT / TALK: fiecare buton ține minte setările tale de sunet pentru o anumită situație. Schimbi modul cu o singură atingere.</div>
+      <div class="feature-title">Trei moduri pentru situații reale</div>
+      <div class="feature-desc">„Discuție scurtă” pentru întrebări și răspunsuri, „Discuție lungă” când cineva îți explică ceva pe larg, plus un mod separat pentru cursuri și ședințe. Schimbi dintr-o atingere.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🔒</span>
@@ -835,7 +834,7 @@
     </div>
     <div class="tech-item">
       <div class="tech-dot"></div>
-      <div><div class="tech-name">Transmisie în timp real</div><div class="tech-role">Cuvânt cu cuvânt, fără întârziere</div></div>
+      <div><div class="tech-name">Traducere frază cu frază</div><div class="tech-role">La câteva secunde după vorbitor</div></div>
     </div>
     <div class="tech-item">
       <div class="tech-dot"></div>
@@ -997,7 +996,7 @@ const observer = new IntersectionObserver(entries => {
 reveals.forEach(r => observer.observe(r));
 
 // Mode chips with descriptions
-const modeData = [["Pentru ședințe, cursuri și prezentări.", "Cel mai precis mod, înțelege contextul.", "Cel mai bun în săli liniștite și la conferințe."], ["Pentru întrebări scurte și răspunsuri rapide.", "Traducere aproape fără întârziere.", "La magazin, la ghișeu, din mers."], ["Pentru o discuție cu mai multe persoane.", "Recunoaște cine vorbește.", "Traduce pe fiecare imediat ce începe să vorbească."]];
+const modeData = [["Întrebări și răspunsuri scurte, orice accent: un bilet, farmacia, casa de marcat.", "Traducere în 2–3 s"], ["Când cineva îți explică sau îți povestește ceva pe larg: medicul, un coleg, instrucțiuni la muncă. Merge și cu mai multe persoane.", "Pe măsură ce vorbește, 3–5 s"], ["O singură persoană vorbește mult timp: un curs, o ședință, o predică. Cea mai precisă traducere.", "Pe blocuri, la fiecare 10–30 s"]];
 
 const chips = document.querySelectorAll('.mode-chip');
 const descEl = document.getElementById('modeDesc');

@@ -140,8 +140,9 @@ def build_page(template, code, strings):
         lang_css += "  *, *::before, *::after { letter-spacing: 0 !important; }\n"
         lang_css += "  body { line-height: 1.5; }\n"
 
-    modes = [strings["mode_meet"], strings["mode_chat"], strings["mode_talk"]]
-    mode_json = json.dumps(modes, ensure_ascii=False).replace("</", "<\\/")
+    # Modes as named in the app: quick chat, long talk, lecture (strings mode_names / mode_lines).
+    modes = strings["mode_lines"]
+    mode_json = json.dumps([[esc(x) for x in m] for m in modes], ensure_ascii=False).replace("</", "<\\/")
 
     base = "" if code == "en" else "../"
     promo_card, strip_class = "", ""
@@ -188,6 +189,10 @@ def build_page(template, code, strings):
         "lang_css": lang_css,
         "mode_data_json": mode_json,
         "mode0_html": "<br>\n      ".join(esc(x) for x in modes[0]),
+        "mode_chips": "\n".join(
+            f'    <div class="mode-chip{" active" if i == 0 else ""}" data-mode="{i}">{esc(n)}</div>'
+            for i, n in enumerate(strings["mode_names"])
+        ),
         "promo_card": promo_card,
         "video_strip_class": strip_class,
         "legal_note": f'<p class="legal-note">{esc(legal)}</p>' if legal else "",

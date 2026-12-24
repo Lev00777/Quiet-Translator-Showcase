@@ -24,27 +24,24 @@
   "video2_title": "On the Road",
   "video2_desc": "A truck driver meets a language barrier at a warehouse.",
   "video_fallback": "Your browser does not support HTML5 video.",
-  "mode_meet": ["For meetings, lectures, and talks.", "High-precision, context-aware engine.", "Best in quiet rooms and conferences."],
-  "mode_chat": ["For quick exchanges and short phrases.", "Low-latency live streaming.", "Shops, counters, on the move."],
-  "mode_talk": ["For live, back-and-forth conversation.", "Multi-speaker, real-time diarization.", "Captures every speaker as they talk."],
   "div_context": "CONTEXT",
   "problem_label": "THE PROBLEM",
-  "problem_title": "Industrial Noise Kills Communication",
-  "problem_text": "Heavy machinery, ambient hum, and crowded factory floors make team communication nearly impossible. Standard translation apps fail — their microphone configs can't isolate voice, and sentence-by-sentence delays are unacceptable on the production floor.",
+  "problem_title": "You Hear Every Word. You Miss the Meaning.",
+  "problem_text": "The doctor explains your treatment. Your manager walks through the new schedule. Your child's teacher talks about school. You nod, catch a few words, and hope to figure out the rest later. Typing into a translator mid-conversation isn't an option, and asking people to repeat themselves gets old fast.",
   "solution_label": "THE SOLUTION",
-  "solution_title": "A Two-Phase Audio Pipeline",
-  "solution_text": "Quiet Translator uses forced microphone routing and an Environment Noise Filter to cut through background interference. Speak into the main mic, get translated audio directly in your earpiece — without distracting the people around you.",
+  "solution_title": "Translation Straight Into Your Earbud",
+  "solution_text": "Start Quiet Translator, put the phone in your pocket, and listen. The app hears the speaker and plays the translation in your earbud, with the text on screen if you want to check a word. No typing, no passing the phone around.",
   "div_features": "FEATURES",
-  "f1_title": "3 Noise Environment Modes",
-  "f1_desc": "Quiet / Normal / Noisy. Each mode tunes pause suppression and audio sensitivity to match your exact environment.",
-  "f2_title": "Bluetooth Headset Support",
-  "f2_desc": "Speak into the phone mic, hear the translation in your earpiece. Translation stays private — no speaker blasting in crowded rooms.",
-  "f3_title": "Real-Time Streaming",
-  "f3_desc": "WebSocket-based audio pipeline. Translation appears word-by-word as you speak — no waiting for full sentences.",
+  "f1_title": "Hands-Free, Screen Off",
+  "f1_desc": "Start it, lock the phone, put it away. The translation keeps playing in your earbud while you look at the person, not the screen.",
+  "f2_title": "Works With Your Earbuds",
+  "f2_desc": "AirPods or any Bluetooth earbuds. Only you hear the translation, so nobody around you is disturbed.",
+  "f3_title": "Keeps Up With the Speaker",
+  "f3_desc": "In Quick chat and Long talk, the translation comes a few seconds after each phrase. For lectures and meetings, the app waits for longer blocks to translate more accurately.",
   "f4_title": "20+ Languages",
   "f4_desc": "English, Arabic, Chinese (Mandarin), Czech, Dutch, French, German, Greek, Hebrew, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Romanian, Russian, Spanish, Thai, Turkish, Ukrainian, and Vietnamese.",
-  "f5_title": "Mode Chips",
-  "f5_desc": "MEET / CHAT / TALK — each chip stores your preferred audio settings for different situations. One tap to switch.",
+  "f5_title": "Three Modes for Real Situations",
+  "f5_desc": "Quick chat for questions and answers, Long talk when someone explains something at length, and a separate mode for lectures and meetings. One tap to switch.",
   "f6_title": "No Recordings on Our Servers",
   "f6_desc": "Your speech is processed in real time to show the translation. We don't keep recordings, transcripts or conversation history on our servers.",
   "screens_label": "UI SHOWCASE",
@@ -57,8 +54,8 @@
   "t2_role": "Context-aware, natural output",
   "t3_name": "Secure Cloud Proxy",
   "t3_role": "No recordings or transcripts kept",
-  "t4_name": "Real-Time Streaming",
-  "t4_role": "Word-by-word, zero delay",
+  "t4_name": "Phrase-by-Phrase Translation",
+  "t4_role": "A few seconds behind the speaker",
   "t5_name": "Mobile Optimized",
   "t5_role": "Designed for iOS and Android devices",
   "t6_name": "Encrypted in Transit",
@@ -74,5 +71,24 @@
   "foot_delete": "Delete Account",
   "foot_contact": "Contact",
   "foot_copy": "All rights reserved · Apple, App Store, and Android are trademarks of their respective owners.",
-  "legal_note": ""
+  "legal_note": "",
+  "mode_names": [
+    "Quick chat",
+    "Long talk",
+    "Lecture, meeting"
+  ],
+  "mode_lines": [
+    [
+      "Questions and short answers, any accent: buying a ticket, the pharmacy, the checkout.",
+      "Translation in 2–3 s"
+    ],
+    [
+      "When someone explains or tells you something at length: a doctor, a colleague, instructions at work. Several people are fine too.",
+      "As they speak, 3–5 s"
+    ],
+    [
+      "One person speaks for a long time: a lecture, a meeting, a sermon. The most accurate translation.",
+      "In blocks, every 10–30 s"
+    ]
+  ]
 }

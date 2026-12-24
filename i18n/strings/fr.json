@@ -24,39 +24,24 @@
   "video2_title": "Sur la route",
   "video2_desc": "Un camionneur se heurte à la barrière de la langue dans un entrepôt.",
   "video_fallback": "Votre navigateur ne prend pas en charge la vidéo HTML5.",
-  "mode_meet": [
-    "Pour les réunions, les cours et les conférences.",
-    "Le mode le plus précis, attentif au contexte.",
-    "Idéal dans une salle calme."
-  ],
-  "mode_chat": [
-    "Pour les questions rapides et les phrases courtes.",
-    "Traduction quasi instantanée.",
-    "Au magasin, au guichet, entre deux courses."
-  ],
-  "mode_talk": [
-    "Pour une vraie conversation à plusieurs.",
-    "Reconnaît qui parle.",
-    "Traduit chacun dès qu'il prend la parole."
-  ],
   "div_context": "CONTEXTE",
   "problem_label": "LE PROBLÈME",
-  "problem_title": "Dans le vacarme, impossible de se comprendre",
-  "problem_text": "Machines lourdes, bourdonnement permanent, ateliers bondés : se comprendre en équipe devient presque impossible. Les applis de traduction classiques n'y arrivent pas. Elles ne savent pas isoler la voix du bruit, et sur une chaîne de production, personne n'a le temps d'attendre la fin de chaque phrase.",
+  "problem_title": "Vous entendez chaque mot, mais le sens vous échappe",
+  "problem_text": "Le médecin vous explique le traitement. Votre responsable présente le nouvel horaire. L'enseignante vous parle de votre enfant. Vous hochez la tête, vous attrapez quelques mots et vous espérez comprendre le reste plus tard. Taper dans un traducteur en pleine conversation, impossible, et faire répéter les gens, ça lasse vite.",
   "solution_label": "LA SOLUTION",
-  "solution_title": "Un traitement audio en deux phases",
-  "solution_text": "Quiet Translator choisit le bon micro et filtre le bruit ambiant. Parlez dans le micro principal et écoutez la traduction dans votre oreillette, sans déranger personne.",
+  "solution_title": "La traduction directement dans votre écouteur",
+  "solution_text": "Lancez Quiet Translator, rangez le téléphone dans votre poche et écoutez. L'application entend votre interlocuteur et vous dit la traduction à l'oreille, avec le texte à l'écran si vous voulez vérifier un mot. Rien à taper, pas besoin de se passer le téléphone.",
   "div_features": "FONCTIONS",
-  "f1_title": "3 modes selon le bruit",
-  "f1_desc": "Calme / Normal / Bruyant. Chaque mode adapte la sensibilité du micro et les pauses entre les phrases à votre environnement.",
-  "f2_title": "Compatible casques Bluetooth",
-  "f2_desc": "Parlez dans le micro du téléphone, écoutez la traduction dans votre oreillette. Vous seul l'entendez : pas besoin de haut-parleur devant tout le monde.",
-  "f3_title": "Traduction en continu",
-  "f3_desc": "Le son est transmis en continu et la traduction s'affiche mot à mot pendant qu'on vous parle, sans attendre la fin de la phrase.",
+  "f1_title": "Mains libres, écran éteint",
+  "f1_desc": "Lancez l'application, verrouillez le téléphone et rangez-le. La traduction continue dans votre écouteur pendant que vous regardez la personne, pas l'écran.",
+  "f2_title": "Fonctionne avec vos écouteurs",
+  "f2_desc": "AirPods ou n'importe quels écouteurs Bluetooth. Vous seul entendez la traduction, personne autour n'est dérangé.",
+  "f3_title": "Suit le rythme de la conversation",
+  "f3_desc": "En mode « Échange rapide » et « Longue conversation », la traduction arrive quelques secondes après chaque phrase. Pour les cours et les réunions, l'application attend des passages plus longs pour traduire plus fidèlement.",
   "f4_title": "Plus de 20 langues",
   "f4_desc": "Anglais, Arabe, Chinois (mandarin), Tchèque, Néerlandais, Français, Allemand, Grec, Hébreu, Indonésien, Italien, Japonais, Coréen, Polonais, Portugais, Roumain, Russe, Espagnol, Thaï, Turc, Ukrainien, Vietnamien.",
-  "f5_title": "Boutons de mode",
-  "f5_desc": "MEET / CHAT / TALK : chaque bouton garde vos réglages audio pour une situation précise. On passe de l'un à l'autre d'un simple toucher.",
+  "f5_title": "Trois modes pour la vraie vie",
+  "f5_desc": "« Échange rapide » pour les questions-réponses, « Longue conversation » quand on vous explique quelque chose en détail, et un mode à part pour les cours et les réunions. On change d'un seul toucher.",
   "f6_title": "Aucun enregistrement sur nos serveurs",
   "f6_desc": "La voix est traitée en temps réel pour afficher la traduction. Nous ne gardons sur nos serveurs ni enregistrements, ni transcriptions, ni historique de conversations.",
   "screens_label": "INTERFACE",
@@ -69,8 +54,8 @@
   "t2_role": "Tient compte du contexte, rendu naturel",
   "t3_name": "Proxy cloud sécurisé",
   "t3_role": "Aucun enregistrement ni transcription conservés",
-  "t4_name": "Diffusion en temps réel",
-  "t4_role": "Mot à mot, sans délai",
+  "t4_name": "Traduction phrase par phrase",
+  "t4_role": "Quelques secondes après votre interlocuteur",
   "t5_name": "Pensé pour le mobile",
   "t5_role": "Conçu pour iOS et Android",
   "t6_name": "Chiffré en transit",
@@ -86,5 +71,24 @@
   "foot_delete": "Supprimer le compte",
   "foot_contact": "Contact",
   "foot_copy": "Tous droits réservés · Apple, App Store et Android sont des marques de leurs propriétaires respectifs.",
-  "legal_note": "Les documents juridiques sont disponibles en anglais."
+  "legal_note": "Les documents juridiques sont disponibles en anglais.",
+  "mode_names": [
+    "Échange rapide",
+    "Longue conversation",
+    "Cours, réunion"
+  ],
+  "mode_lines": [
+    [
+      "Questions et réponses courtes, tous les accents : acheter un billet, la pharmacie, la caisse.",
+      "Traduction en 2–3 s"
+    ],
+    [
+      "Quand on vous explique ou raconte quelque chose en détail : médecin, collègue, consignes au travail. Même à plusieurs.",
+      "En direct, 3–5 s"
+    ],
+    [
+      "Une personne parle longtemps : cours, réunion, sermon. La traduction la plus précise.",
+      "Par blocs, toutes les 10–30 s"
+    ]
+  ]
 }
