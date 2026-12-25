@@ -207,6 +207,9 @@ def build_page(template, code, strings):
         ),
         "promo_card": promo_card,
         # First screenshot: localized store screenshot img/screens/shot1_<code>.jpg, English if missing.
+        "app_shots": "".join(
+            f'    <div class="screenshot-frame shot-hero"><img src="{base}img/screens/app{n}_{code if (ROOT / "img" / "screens" / f"app{n}_{code}.jpg").exists() else "en"}.jpg" alt="{esc(strings["screen_alt"])} {n}" width="402" height="874" loading="lazy"></div>\n'
+            for n in range(2, 7)),
         "shot1": f"img/screens/shot1_{code if (ROOT / 'img' / 'screens' / f'shot1_{code}.jpg').exists() else 'en'}.jpg",
         "video_strip_class": strip_class,
         "legal_note": f'<p class="legal-note">{esc(legal)}</p>' if legal else "",
