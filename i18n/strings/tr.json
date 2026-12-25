@@ -24,39 +24,24 @@
   "video2_title": "Yolda",
   "video2_desc": "Bir tır şoförü depoda dil engeliyle karşılaşıyor.",
   "video_fallback": "Tarayıcınız HTML5 videoyu desteklemiyor.",
-  "mode_meet": [
-    "Toplantılar, dersler ve sunumlar için.",
-    "En hassas mod, bağlamı anlar.",
-    "Sessiz salonlarda ve konferanslarda ideal."
-  ],
-  "mode_chat": [
-    "Kısa sorular ve hızlı cevaplar için.",
-    "Neredeyse beklemeden çeviri.",
-    "Mağazada, gişede, ayaküstü."
-  ],
-  "mode_talk": [
-    "Birkaç kişiyle canlı sohbet için.",
-    "Kimin konuştuğunu ayırt eder.",
-    "Herkesi söze başladığı anda çevirir."
-  ],
   "div_context": "BAĞLAM",
   "problem_label": "SORUN",
-  "problem_title": "Bu gürültüde kimse kimseyi duymuyor",
-  "problem_text": "Ağır makineler, bitmeyen uğultu ve kalabalık atölyeler: böyle bir ortamda ekibin anlaşması neredeyse imkânsız. Sıradan çeviri uygulamaları burada işe yaramaz. Sesi gürültüden ayıramazlar, üretim hattında da kimsenin her cümlenin bitmesini bekleyecek vakti yoktur.",
+  "problem_title": "Her kelimeyi duyuyorsunuz ama ne demek istendiğini kaçırıyorsunuz",
+  "problem_text": "Doktor tedavinizi anlatıyor. Müdürünüz yeni çalışma programını açıklıyor. Öğretmen çocuğunuz hakkında konuşuyor. Başınızı sallıyor, birkaç kelime yakalıyor ve gerisini sonra anlamayı umuyorsunuz. Konuşmanın ortasında çeviri uygulamasına yazı yazmak olmaz, sürekli tekrar ettirmek de çabuk yorar.",
   "solution_label": "ÇÖZÜM",
-  "solution_title": "İki aşamalı ses işleme",
-  "solution_text": "Quiet Translator doğru mikrofonu kendisi seçer ve arka plandaki gürültüyü süzer. Ana mikrofona konuşun, çeviriyi kulaklığınızdan dinleyin; kimseyi rahatsız etmeden.",
+  "solution_title": "Çeviri doğrudan kulaklığınızda",
+  "solution_text": "Quiet Translator'ı başlatın, telefonu cebinize koyun ve dinleyin. Uygulama karşınızdakini duyar ve çeviriyi kulağınıza okur; bir kelimeyi kontrol etmek isterseniz metin ekranda durur. Yazı yazmak da, telefonu elden ele vermek de yok.",
   "div_features": "ÖZELLİKLER",
-  "f1_title": "3 gürültü modu",
-  "f1_desc": "Sessiz / Normal / Gürültülü. Her mod, mikrofon hassasiyetini ve cümle aralarındaki duraklamaları ortamınıza göre ayarlar.",
-  "f2_title": "Bluetooth kulaklık desteği",
-  "f2_desc": "Telefonun mikrofonuna konuşun, çeviriyi kulaklıktan dinleyin. Onu yalnızca siz duyarsınız; kalabalıkta hoparlörü açmanıza gerek kalmaz.",
-  "f3_title": "Gerçek zamanlı akış",
-  "f3_desc": "Ses kesintisiz aktarılır, çeviri de karşınızdaki konuşurken kelime kelime belirir. Cümlenin bitmesini beklemeniz gerekmez.",
+  "f1_title": "Eller serbest, ekran kapalı",
+  "f1_desc": "Başlatın, telefonu kilitleyin ve kaldırın. Siz ekrana değil karşınızdaki kişiye bakarken çeviri kulaklıkta çalmaya devam eder.",
+  "f2_title": "Kendi kulaklığınızla çalışır",
+  "f2_desc": "AirPods ya da herhangi bir Bluetooth kulaklık. Çeviriyi yalnızca siz duyarsınız, etraftaki kimse rahatsız olmaz.",
+  "f3_title": "Konuşmanın hızına yetişir",
+  "f3_desc": "“Kısa sohbet” ve “Uzun sohbet” modlarında çeviri her cümleden birkaç saniye sonra gelir. Derslerde ve toplantılarda uygulama daha doğru çevirmek için daha uzun bölümleri bekler.",
   "f4_title": "20'den fazla dil",
   "f4_desc": "İngilizce, Arapça, Çince (Mandarin), Çekçe, Felemenkçe, Fransızca, Almanca, Yunanca, İbranice, Endonezce, İtalyanca, Japonca, Korece, Lehçe, Portekizce, Romence, Rusça, İspanyolca, Tayca, Türkçe, Ukraynaca, Vietnamca.",
-  "f5_title": "Mod düğmeleri",
-  "f5_desc": "MEET / CHAT / TALK: her düğme, farklı bir durum için ses ayarlarınızı hatırlar. Tek dokunuşla geçiş yaparsınız.",
+  "f5_title": "Gerçek durumlar için üç mod",
+  "f5_desc": "Soru-cevap için “Kısa sohbet”, biri bir şeyi uzun uzun anlattığında “Uzun sohbet”, dersler ve toplantılar için de ayrı bir mod. Tek dokunuşla geçiş yapın.",
   "f6_title": "Sunucularımızda kayıt yok",
   "f6_desc": "Konuşma, çeviriyi göstermek için anında işlenir. Sunucularımızda ses kaydı, döküm ya da konuşma geçmişi saklamayız.",
   "screens_label": "ARAYÜZ",
@@ -69,8 +54,8 @@
   "t2_role": "Bağlamı anlar, doğal sonuç verir",
   "t3_name": "Güvenli bulut proxy",
   "t3_role": "Ses kaydı veya döküm saklanmaz",
-  "t4_name": "Gerçek zamanlı akış",
-  "t4_role": "Kelime kelime, gecikmesiz",
+  "t4_name": "Cümle cümle çeviri",
+  "t4_role": "Konuşmacının birkaç saniye gerisinden",
   "t5_name": "Mobil cihazlara özel",
   "t5_role": "iOS ve Android için tasarlandı",
   "t6_name": "Aktarımda şifreleme",
@@ -86,5 +71,24 @@
   "foot_delete": "Hesabı Sil",
   "foot_contact": "İletişim",
   "foot_copy": "Tüm hakları saklıdır · Apple, App Store ve Android, ilgili sahiplerinin ticari markalarıdır.",
-  "legal_note": "Yasal belgeler İngilizce olarak sunulmaktadır."
+  "legal_note": "Yasal belgeler İngilizce olarak sunulmaktadır.",
+  "mode_names": [
+    "Kısa sohbet",
+    "Uzun sohbet",
+    "Ders, toplantı"
+  ],
+  "mode_lines": [
+    [
+      "Sorular ve kısa cevaplar, her aksan: bilet almak, eczane, kasa.",
+      "2–3 sn'de çeviri"
+    ],
+    [
+      "Biri size bir şeyi ayrıntılı anlattığında veya açıkladığında: doktor, iş arkadaşı, iş talimatları. Birkaç kişiyle de olur.",
+      "Konuşurken, 3–5 sn"
+    ],
+    [
+      "Bir kişi uzun süre konuşur: ders, toplantı, vaaz. En doğru çeviri.",
+      "Bloklar halinde, 10–30 sn'de bir"
+    ]
+  ]
 }

@@ -24,39 +24,24 @@
   "video2_title": "W trasie",
   "video2_desc": "Kierowca ciężarówki trafia na barierę językową w magazynie.",
   "video_fallback": "Twoja przeglądarka nie obsługuje wideo HTML5.",
-  "mode_meet": [
-    "Na spotkania, wykłady i prezentacje.",
-    "Najdokładniejszy tryb, rozumie kontekst.",
-    "Najlepszy w cichej sali i na konferencji."
-  ],
-  "mode_chat": [
-    "Na krótkie pytania i szybkie odpowiedzi.",
-    "Tłumaczenie niemal bez opóźnień.",
-    "W sklepie, w okienku, w biegu."
-  ],
-  "mode_talk": [
-    "Na rozmowę z kilkoma osobami naraz.",
-    "Rozpoznaje, kto właśnie mówi.",
-    "Tłumaczy każdego, gdy tylko zacznie mówić."
-  ],
   "div_context": "KONTEKST",
   "problem_label": "PROBLEM",
-  "problem_title": "W takim hałasie nikt nikogo nie słyszy",
-  "problem_text": "Ciężkie maszyny, ciągły szum, zatłoczone hale: w takich warunkach zespół prawie nie może się dogadać. Zwykłe aplikacje do tłumaczenia sobie nie radzą. Nie potrafią oddzielić głosu od hałasu, a na produkcji nikt nie ma czasu czekać, aż skończy się każde zdanie.",
+  "problem_title": "Słyszysz każde słowo, ale umyka ci sens",
+  "problem_text": "Lekarz tłumaczy, jak będzie wyglądało leczenie. Szef omawia nowy grafik. Nauczycielka mówi o twoim dziecku. Kiwasz głową, łapiesz pojedyncze słowa i liczysz, że resztę zrozumiesz później. Pisać w tłumaczu w środku rozmowy się nie da, a ciągłe proszenie o powtórzenie szybko męczy obie strony.",
   "solution_label": "ROZWIĄZANIE",
-  "solution_title": "Dwuetapowe przetwarzanie dźwięku",
-  "solution_text": "Quiet Translator sam wybiera właściwy mikrofon i odfiltrowuje hałas w tle. Mów do głównego mikrofonu, a tłumaczenie usłyszysz w słuchawce, nikomu nie przeszkadzając.",
+  "solution_title": "Tłumaczenie prosto do słuchawki",
+  "solution_text": "Włącz Quiet Translator, schowaj telefon do kieszeni i słuchaj. Aplikacja słyszy rozmówcę i czyta ci tłumaczenie do ucha, a tekst zostaje na ekranie, gdybyś chciał sprawdzić słowo. Bez pisania i bez podawania sobie telefonu.",
   "div_features": "FUNKCJE",
-  "f1_title": "3 tryby hałasu",
-  "f1_desc": "Cicho / Normalnie / Głośno. Każdy tryb dopasowuje czułość mikrofonu i przerwy między zdaniami do otoczenia.",
-  "f2_title": "Obsługa słuchawek Bluetooth",
-  "f2_desc": "Mów do mikrofonu telefonu, a tłumaczenia słuchaj w słuchawce. Słyszysz je tylko ty, bez włączania głośnika przy wszystkich.",
-  "f3_title": "Tłumaczenie na bieżąco",
-  "f3_desc": "Dźwięk płynie bez przerwy, a tłumaczenie pojawia się słowo po słowie, gdy ktoś mówi. Nie trzeba czekać do końca zdania.",
+  "f1_title": "Bez rąk, z wyłączonym ekranem",
+  "f1_desc": "Włącz, zablokuj telefon i schowaj go. Tłumaczenie dalej gra w słuchawce, a ty patrzysz na człowieka, nie w ekran.",
+  "f2_title": "Działa z twoimi słuchawkami",
+  "f2_desc": "AirPods albo dowolne słuchawki Bluetooth. Tłumaczenie słyszysz tylko ty, nikomu wokół nie przeszkadza.",
+  "f3_title": "Nadąża za rozmówcą",
+  "f3_desc": "W trybach „Krótka rozmowa” i „Długa rozmowa” tłumaczenie przychodzi kilka sekund po każdym zdaniu. Na wykładach i zebraniach aplikacja czeka na dłuższe fragmenty, żeby przetłumaczyć dokładniej.",
   "f4_title": "Ponad 20 języków",
   "f4_desc": "Angielski, Arabski, Chiński (mandaryński), Czeski, Niderlandzki, Francuski, Niemiecki, Grecki, Hebrajski, Indonezyjski, Włoski, Japoński, Koreański, Polski, Portugalski, Rumuński, Rosyjski, Hiszpański, Tajski, Turecki, Ukraiński, Wietnamski.",
-  "f5_title": "Przyciski trybów",
-  "f5_desc": "MEET / CHAT / TALK: każdy przycisk pamięta twoje ustawienia dźwięku do innej sytuacji. Przełączasz jednym dotknięciem.",
+  "f5_title": "Trzy tryby na prawdziwe sytuacje",
+  "f5_desc": "„Krótka rozmowa” do pytań i odpowiedzi, „Długa rozmowa”, gdy ktoś coś szczegółowo tłumaczy, i osobny tryb na wykłady i zebrania. Przełączasz jednym dotknięciem.",
   "f6_title": "Bez nagrań na naszych serwerach",
   "f6_desc": "Mowa jest przetwarzana na bieżąco, żeby pokazać tłumaczenie. Na naszych serwerach nie przechowujemy nagrań, transkrypcji ani historii rozmów.",
   "screens_label": "INTERFEJS",
@@ -69,8 +54,8 @@
   "t2_role": "Rozumie kontekst, brzmi naturalnie",
   "t3_name": "Bezpieczne proxy w chmurze",
   "t3_role": "Bez przechowywania nagrań i transkrypcji",
-  "t4_name": "Transmisja w czasie rzeczywistym",
-  "t4_role": "Słowo po słowie, bez opóźnień",
+  "t4_name": "Tłumaczenie zdanie po zdaniu",
+  "t4_role": "Kilka sekund za rozmówcą",
   "t5_name": "Zoptymalizowane pod telefony",
   "t5_role": "Stworzone dla iOS i Androida",
   "t6_name": "Szyfrowanie w transmisji",
@@ -86,5 +71,24 @@
   "foot_delete": "Usuń konto",
   "foot_contact": "Kontakt",
   "foot_copy": "Wszelkie prawa zastrzeżone · Apple, App Store i Android są znakami towarowymi ich właścicieli.",
-  "legal_note": "Dokumenty prawne są dostępne w języku angielskim."
+  "legal_note": "Dokumenty prawne są dostępne w języku angielskim.",
+  "mode_names": [
+    "Krótka rozmowa",
+    "Długa rozmowa",
+    "Wykład, zebranie"
+  ],
+  "mode_lines": [
+    [
+      "Pytania i krótkie odpowiedzi, każdy akcent: kupno biletu, apteka, kasa.",
+      "Tłumaczenie w 2–3 s"
+    ],
+    [
+      "Gdy ktoś coś szczegółowo wyjaśnia lub opowiada: lekarz, współpracownik, instrukcje w pracy. Także z kilkoma osobami.",
+      "W trakcie mówienia, 3–5 s"
+    ],
+    [
+      "Jedna osoba mówi długo: wykład, zebranie, kazanie. Najdokładniejsze tłumaczenie.",
+      "Blokami, co 10–30 s"
+    ]
+  ]
 }

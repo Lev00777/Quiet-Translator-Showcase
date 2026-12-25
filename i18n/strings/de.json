@@ -24,39 +24,24 @@
   "video2_title": "Unterwegs",
   "video2_desc": "Ein Lkw-Fahrer stößt im Lager auf eine Sprachbarriere.",
   "video_fallback": "Dein Browser unterstützt kein HTML5-Video.",
-  "mode_meet": [
-    "Für Meetings, Vorlesungen und Vorträge.",
-    "Der genaueste Modus, versteht den Zusammenhang.",
-    "Ideal in ruhigen Räumen und auf Konferenzen."
-  ],
-  "mode_chat": [
-    "Für kurze Fragen und schnelle Antworten.",
-    "Übersetzung fast ohne Verzögerung.",
-    "Im Laden, am Schalter, zwischendurch."
-  ],
-  "mode_talk": [
-    "Für echte Gespräche mit mehreren Leuten.",
-    "Erkennt, wer gerade spricht.",
-    "Übersetzt jeden, sobald er das Wort ergreift."
-  ],
   "div_context": "KONTEXT",
   "problem_label": "DAS PROBLEM",
-  "problem_title": "Bei diesem Lärm versteht keiner ein Wort",
-  "problem_text": "Schwere Maschinen, ständiges Brummen, volle Hallen: Da kann sich ein Team kaum noch verständigen. Gewöhnliche Übersetzer-Apps scheitern hier. Sie können die Stimme nicht vom Lärm trennen, und in der Produktion hat niemand Zeit, auf das Ende jedes Satzes zu warten.",
+  "problem_title": "Du hörst jedes Wort, aber verstehst nicht, worum es geht",
+  "problem_text": "Die Ärztin erklärt deine Behandlung. Dein Chef geht den neuen Dienstplan durch. Die Lehrerin spricht über dein Kind. Du nickst, schnappst ein paar Wörter auf und hoffst, den Rest später zu verstehen. Mitten im Gespräch etwas in einen Übersetzer zu tippen, geht nicht, und ständig nachzufragen nervt alle schnell.",
   "solution_label": "DIE LÖSUNG",
-  "solution_title": "Zweistufige Audioverarbeitung",
-  "solution_text": "Quiet Translator wählt das passende Mikrofon und filtert Hintergrundlärm heraus. Sprich ins Hauptmikrofon und hör die Übersetzung im Ohrhörer, ohne andere zu stören.",
+  "solution_title": "Die Übersetzung direkt im Ohr",
+  "solution_text": "Starte Quiet Translator, steck das Handy in die Tasche und hör zu. Die App hört dein Gegenüber und spricht dir die Übersetzung ins Ohr, den Text siehst du auf dem Bildschirm, falls du ein Wort nachprüfen willst. Kein Tippen, kein Hin- und Herreichen des Handys.",
   "div_features": "FUNKTIONEN",
-  "f1_title": "3 Lärmmodi",
-  "f1_desc": "Leise / Normal / Laut. Jeder Modus stimmt Mikrofonempfindlichkeit und Sprechpausen auf deine Umgebung ab.",
-  "f2_title": "Bluetooth-Headsets",
-  "f2_desc": "Sprich ins Handymikrofon und hör die Übersetzung im Ohrhörer. Nur du hörst sie – kein Lautsprecher, der den ganzen Raum beschallt.",
-  "f3_title": "Echtzeit-Streaming",
-  "f3_desc": "Der Ton wird laufend übertragen, und die Übersetzung erscheint Wort für Wort, während gesprochen wird. Niemand muss auf das Satzende warten.",
+  "f1_title": "Freihändig, Bildschirm aus",
+  "f1_desc": "Starten, Handy sperren, wegstecken. Die Übersetzung läuft weiter im Ohrhörer, und du schaust die Person an, nicht den Bildschirm.",
+  "f2_title": "Mit deinen Ohrhörern",
+  "f2_desc": "AirPods oder beliebige Bluetooth-Ohrhörer. Nur du hörst die Übersetzung, niemand um dich herum wird gestört.",
+  "f3_title": "Hält mit dem Gespräch Schritt",
+  "f3_desc": "In „Kurzes Gespräch“ und „Langes Gespräch“ kommt die Übersetzung wenige Sekunden nach jedem Satz. Bei Vorträgen und Versammlungen wartet die App auf längere Abschnitte und übersetzt dafür genauer.",
   "f4_title": "Über 20 Sprachen",
   "f4_desc": "Englisch, Arabisch, Chinesisch (Mandarin), Tschechisch, Niederländisch, Französisch, Deutsch, Griechisch, Hebräisch, Indonesisch, Italienisch, Japanisch, Koreanisch, Polnisch, Portugiesisch, Rumänisch, Russisch, Spanisch, Thailändisch, Türkisch, Ukrainisch, Vietnamesisch.",
-  "f5_title": "Modus-Buttons",
-  "f5_desc": "MEET / CHAT / TALK – jeder Button merkt sich deine Audioeinstellungen für eine bestimmte Situation. Umschalten mit einem Tippen.",
+  "f5_title": "Drei Modi für echte Situationen",
+  "f5_desc": "„Kurzes Gespräch“ für Fragen und Antworten, „Langes Gespräch“, wenn dir jemand etwas ausführlich erklärt, und ein eigener Modus für Vorträge und Versammlungen. Umschalten mit einem Tippen.",
   "f6_title": "Keine Aufnahmen auf unseren Servern",
   "f6_desc": "Die Sprache wird in Echtzeit verarbeitet, um die Übersetzung anzuzeigen. Auf unseren Servern speichern wir keine Aufnahmen, keine Transkripte und keinen Gesprächsverlauf.",
   "screens_label": "OBERFLÄCHE",
@@ -69,8 +54,8 @@
   "t2_role": "Kontextbewusst, natürlich formuliert",
   "t3_name": "Sicherer Cloud-Proxy",
   "t3_role": "Keine Aufnahmen oder Transkripte gespeichert",
-  "t4_name": "Echtzeit-Streaming",
-  "t4_role": "Wort für Wort, ohne Verzögerung",
+  "t4_name": "Übersetzung Satz für Satz",
+  "t4_role": "Wenige Sekunden nach dem Sprecher",
   "t5_name": "Für Mobilgeräte optimiert",
   "t5_role": "Entwickelt für iOS und Android",
   "t6_name": "Verschlüsselte Übertragung",
@@ -86,5 +71,24 @@
   "foot_delete": "Konto löschen",
   "foot_contact": "Kontakt",
   "foot_copy": "Alle Rechte vorbehalten · Apple, App Store und Android sind Marken ihrer jeweiligen Inhaber.",
-  "legal_note": "Die rechtlichen Dokumente sind auf Englisch verfügbar."
+  "legal_note": "Die rechtlichen Dokumente sind auf Englisch verfügbar.",
+  "mode_names": [
+    "Kurzes Gespräch",
+    "Langes Gespräch",
+    "Vortrag, Versammlung"
+  ],
+  "mode_lines": [
+    [
+      "Fragen und kurze Antworten, jeder Akzent: Ticket kaufen, Apotheke, Kasse.",
+      "Übersetzung in 2–3 s"
+    ],
+    [
+      "Wenn dir jemand ausführlich etwas erklärt oder erzählt: Arzt, Kollege, Anweisungen bei der Arbeit. Auch mit mehreren Personen.",
+      "Beim Sprechen, 3–5 s"
+    ],
+    [
+      "Eine Person spricht lange: Vortrag, Versammlung, Predigt. Die genaueste Übersetzung.",
+      "In Blöcken, alle 10–30 s"
+    ]
+  ]
 }
