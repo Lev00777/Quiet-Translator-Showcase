@@ -23,7 +23,8 @@ SITE = "https://quiettranslator.com/"
 
 # code, native name, text direction, hreflang, og:locale, font override
 # Font override: Google Fonts family that replaces the Latin-only display/mono
-# fonts (and optionally body font) for scripts they don't cover.
+# fonts (and optionally body font) for scripts they don't cover. An optional third
+# item lists the weights to load when the family has no 900 (default "400;700;900").
 LANGS = [
     ("en", "English", "ltr", "en", "en_US", None),
     ("es", "Español", "ltr", "es", "es_ES", None),
@@ -43,15 +44,26 @@ LANGS = [
     ("ko", "한국어", "ltr", "ko", "ko_KR", ("Noto Sans KR", True)),
     ("ar", "العربية", "rtl", "ar", "ar_AR", ("Noto Kufi Arabic", True)),
     ("he", "עברית", "rtl", "he", "he_IL", ("Noto Sans Hebrew", True)),
+    ("fa", "فارسی", "rtl", "fa", "fa_IR", ("Vazirmatn", True)),
+    ("ur", "اردو", "rtl", "ur", "ur_PK", ("Noto Nastaliq Urdu", True, "400;700")),
+    ("hi", "हिन्दी", "ltr", "hi", "hi_IN", ("Noto Sans Devanagari", True)),
+    ("bn", "বাংলা", "ltr", "bn", "bn_BD", ("Noto Sans Bengali", True)),
+    ("ml", "മലയാളം", "ltr", "ml", "ml_IN", ("Noto Sans Malayalam", True)),
+    ("tl", "Tagalog", "ltr", "tl", "tl_PH", ("Exo 2", False)),
 ]
 
 # Keys a language may define only when it has its own promo video (video/promo_<code>.mp4).
 OPTIONAL_KEYS = {"video0_title", "video0_desc", "video0_aria", "image1_alt", "image2_alt"}
 
 # Scripts where wide letter-spacing hurts readability (or breaks Arabic joining).
-NO_TRACKING = {"ar", "he", "th", "zh", "ko"}
+NO_TRACKING = {"ar", "he", "th", "zh", "ko", "fa", "ur", "hi", "bn", "ml"}
 # Scripts with stacked marks above/below letters that collide at the tight hero line-height.
-TALL_MARKS = {"ar", "th", "vi"}
+TALL_MARKS = {"ar", "th", "vi", "fa", "hi", "bn", "ml"}
+# Nastaliq script (Urdu) hangs far below the baseline and needs much more line height.
+NASTALIQ = {"ur"}
+# Indic scripts: glyphs are wider than the "0" that ch counts, and the hyphenation
+# dictionaries split words badly, so the hero title gets more room and no auto hyphens.
+INDIC = {"hi", "bn", "ml"}
 
 
 def url_for(code):
@@ -123,10 +135,11 @@ def build_page(template, code, strings):
 
     font_link, lang_css = "", ""
     if font:
-        family, body_too = font
+        family, body_too, *weights = font
         q = family.replace(" ", "+")
+        wght = weights[0] if weights else "400;700;900"
         font_link = (
-            f'<link href="https://fonts.googleapis.com/css2?family={q}:wght@400;700;900'
+            f'<link href="https://fonts.googleapis.com/css2?family={q}:wght@{wght}'
             '&display=swap" rel="stylesheet">'
         )
         stack = f"'{family}', sans-serif"
@@ -139,6 +152,11 @@ def build_page(template, code, strings):
     if code in NO_TRACKING:
         lang_css += "  *, *::before, *::after { letter-spacing: 0 !important; }\n"
         lang_css += "  body { line-height: 1.5; }\n"
+    if code in NASTALIQ:
+        lang_css += "  .hero-title { line-height: 1.9; }\n  body { line-height: 2; }\n"
+        lang_css += "  p, li, h3, .feature-desc { line-height: 2.1 !important; }\n"
+    if code in INDIC:
+        lang_css += "  .hero-title { max-width: 22ch; hyphens: manual; font-size: clamp(26px, 5vw, 54px); }\n"
 
     # Modes as named in the app: quick chat, long talk, lecture (strings mode_names / mode_lines).
     modes = strings["mode_lines"]
