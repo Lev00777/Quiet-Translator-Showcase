@@ -750,15 +750,14 @@
   </div>
 
   <div class="modes" style="margin-top:48px;" id="modeChips">
-    <div class="mode-chip active" data-mode="0">MEET</div>
-    <div class="mode-chip" data-mode="1">CHAT</div>
-    <div class="mode-chip" data-mode="2">TALK</div>
+    <div class="mode-chip active" data-mode="0">Échange rapide</div>
+    <div class="mode-chip" data-mode="1">Longue conversation</div>
+    <div class="mode-chip" data-mode="2">Cours, réunion</div>
   </div>
   <div class="mode-desc">
     <div class="mode-desc-text visible" id="modeDesc">
-      Pour les réunions, les cours et les conférences.<br>
-      Le mode le plus précis, attentif au contexte.<br>
-      Idéal dans une salle calme.
+      Questions et réponses courtes, tous les accents : acheter un billet, la pharmacie, la caisse.<br>
+      Traduction en 2–3 s
     </div>
   </div>
 </section>
@@ -769,12 +768,12 @@
   <br><br>
   <div class="two-col reveal">
     <div class="problem-card" data-label="⚠ LE PROBLÈME">
-      <h3>Dans le vacarme, impossible de se comprendre</h3>
-      <p>Machines lourdes, bourdonnement permanent, ateliers bondés : se comprendre en équipe devient presque impossible. Les applis de traduction classiques n'y arrivent pas. Elles ne savent pas isoler la voix du bruit, et sur une chaîne de production, personne n'a le temps d'attendre la fin de chaque phrase.</p>
+      <h3>Vous entendez chaque mot, mais le sens vous échappe</h3>
+      <p>Le médecin vous explique le traitement. Votre responsable présente le nouvel horaire. L'enseignante vous parle de votre enfant. Vous hochez la tête, vous attrapez quelques mots et vous espérez comprendre le reste plus tard. Taper dans un traducteur en pleine conversation, impossible, et faire répéter les gens, ça lasse vite.</p>
     </div>
     <div class="solution-card" data-label="✦ LA SOLUTION">
-      <h3>Un traitement audio en deux phases</h3>
-      <p>Quiet Translator choisit le bon micro et filtre le bruit ambiant. Parlez dans le micro principal et écoutez la traduction dans votre oreillette, sans déranger personne.</p>
+      <h3>La traduction directement dans votre écouteur</h3>
+      <p>Lancez Quiet Translator, rangez le téléphone dans votre poche et écoutez. L'application entend votre interlocuteur et vous dit la traduction à l'oreille, avec le texte à l'écran si vous voulez vérifier un mot. Rien à taper, pas besoin de se passer le téléphone.</p>
     </div>
   </div>
 </section>
@@ -786,18 +785,18 @@
   <div class="features-grid reveal">
     <div class="feature-card">
       <span class="feature-icon">🔊</span>
-      <div class="feature-title">3 modes selon le bruit</div>
-      <div class="feature-desc">Calme / Normal / Bruyant. Chaque mode adapte la sensibilité du micro et les pauses entre les phrases à votre environnement.</div>
+      <div class="feature-title">Mains libres, écran éteint</div>
+      <div class="feature-desc">Lancez l'application, verrouillez le téléphone et rangez-le. La traduction continue dans votre écouteur pendant que vous regardez la personne, pas l'écran.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🎧</span>
-      <div class="feature-title">Compatible casques Bluetooth</div>
-      <div class="feature-desc">Parlez dans le micro du téléphone, écoutez la traduction dans votre oreillette. Vous seul l'entendez : pas besoin de haut-parleur devant tout le monde.</div>
+      <div class="feature-title">Fonctionne avec vos écouteurs</div>
+      <div class="feature-desc">AirPods ou n'importe quels écouteurs Bluetooth. Vous seul entendez la traduction, personne autour n'est dérangé.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">⚡</span>
-      <div class="feature-title">Traduction en continu</div>
-      <div class="feature-desc">Le son est transmis en continu et la traduction s'affiche mot à mot pendant qu'on vous parle, sans attendre la fin de la phrase.</div>
+      <div class="feature-title">Suit le rythme de la conversation</div>
+      <div class="feature-desc">En mode « Échange rapide » et « Longue conversation », la traduction arrive quelques secondes après chaque phrase. Pour les cours et les réunions, l'application attend des passages plus longs pour traduire plus fidèlement.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🌐</span>
@@ -806,8 +805,8 @@
     </div>
     <div class="feature-card">
       <span class="feature-icon">🛸</span>
-      <div class="feature-title">Boutons de mode</div>
-      <div class="feature-desc">MEET / CHAT / TALK : chaque bouton garde vos réglages audio pour une situation précise. On passe de l'un à l'autre d'un simple toucher.</div>
+      <div class="feature-title">Trois modes pour la vraie vie</div>
+      <div class="feature-desc">« Échange rapide » pour les questions-réponses, « Longue conversation » quand on vous explique quelque chose en détail, et un mode à part pour les cours et les réunions. On change d'un seul toucher.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🔒</span>
@@ -852,7 +851,7 @@
     </div>
     <div class="tech-item">
       <div class="tech-dot"></div>
-      <div><div class="tech-name">Diffusion en temps réel</div><div class="tech-role">Mot à mot, sans délai</div></div>
+      <div><div class="tech-name">Traduction phrase par phrase</div><div class="tech-role">Quelques secondes après votre interlocuteur</div></div>
     </div>
     <div class="tech-item">
       <div class="tech-dot"></div>
@@ -1020,7 +1019,7 @@ const observer = new IntersectionObserver(entries => {
 reveals.forEach(r => observer.observe(r));
 
 // Mode chips with descriptions
-const modeData = [["Pour les réunions, les cours et les conférences.", "Le mode le plus précis, attentif au contexte.", "Idéal dans une salle calme."], ["Pour les questions rapides et les phrases courtes.", "Traduction quasi instantanée.", "Au magasin, au guichet, entre deux courses."], ["Pour une vraie conversation à plusieurs.", "Reconnaît qui parle.", "Traduit chacun dès qu'il prend la parole."]];
+const modeData = [["Questions et réponses courtes, tous les accents : acheter un billet, la pharmacie, la caisse.", "Traduction en 2–3 s"], ["Quand on vous explique ou raconte quelque chose en détail : médecin, collègue, consignes au travail. Même à plusieurs.", "En direct, 3–5 s"], ["Une personne parle longtemps : cours, réunion, sermon. La traduction la plus précise.", "Par blocs, toutes les 10–30 s"]];
 
 const chips = document.querySelectorAll('.mode-chip');
 const descEl = document.getElementById('modeDesc');

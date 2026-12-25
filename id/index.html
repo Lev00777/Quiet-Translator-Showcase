@@ -750,15 +750,14 @@
   </div>
 
   <div class="modes" style="margin-top:48px;" id="modeChips">
-    <div class="mode-chip active" data-mode="0">MEET</div>
-    <div class="mode-chip" data-mode="1">CHAT</div>
-    <div class="mode-chip" data-mode="2">TALK</div>
+    <div class="mode-chip active" data-mode="0">Obrolan singkat</div>
+    <div class="mode-chip" data-mode="1">Obrolan panjang</div>
+    <div class="mode-chip" data-mode="2">Kuliah, pertemuan</div>
   </div>
   <div class="mode-desc">
     <div class="mode-desc-text visible" id="modeDesc">
-      Untuk rapat, kuliah, dan presentasi.<br>
-      Mode paling akurat, memahami konteks.<br>
-      Paling pas di ruangan tenang dan konferensi.
+      Pertanyaan dan jawaban singkat, logat apa pun: beli tiket, apotek, kasir.<br>
+      Terjemahan dalam 2–3 dtk
     </div>
   </div>
 </section>
@@ -769,12 +768,12 @@
   <br><br>
   <div class="two-col reveal">
     <div class="problem-card" data-label="⚠ MASALAHNYA">
-      <h3>Di Tengah Bising, Komunikasi Lumpuh</h3>
-      <p>Mesin berat, dengung tanpa henti, dan lantai pabrik yang padat membuat tim nyaris tak bisa berkomunikasi. Aplikasi terjemahan biasa tidak sanggup di sini. Suara tidak bisa dipisahkan dari bising, dan di lini produksi tak ada waktu untuk menunggu setiap kalimat selesai.</p>
+      <h3>Anda mendengar setiap kata, tapi tidak menangkap maksudnya</h3>
+      <p>Dokter menjelaskan pengobatan Anda. Atasan membahas jadwal kerja baru. Guru bercerita tentang anak Anda. Anda mengangguk, menangkap beberapa kata, dan berharap bisa memahami sisanya nanti. Mengetik di aplikasi penerjemah di tengah obrolan jelas tidak mungkin, dan terus minta diulang cepat bikin capek.</p>
     </div>
     <div class="solution-card" data-label="✦ SOLUSINYA">
-      <h3>Pemrosesan Audio Dua Tahap</h3>
-      <p>Quiet Translator memilih mikrofon yang tepat dan menyaring bising di sekitar. Bicaralah ke mikrofon utama dan dengarkan terjemahannya di earphone, tanpa mengganggu orang lain.</p>
+      <h3>Terjemahan langsung di earphone Anda</h3>
+      <p>Nyalakan Quiet Translator, masukkan ponsel ke saku, lalu dengarkan. Aplikasi mendengar lawan bicara dan membacakan terjemahannya di telinga Anda, dengan teks di layar kalau ingin mengecek satu kata. Tanpa mengetik, tanpa oper-oper ponsel.</p>
     </div>
   </div>
 </section>
@@ -786,18 +785,18 @@
   <div class="features-grid reveal">
     <div class="feature-card">
       <span class="feature-icon">🔊</span>
-      <div class="feature-title">3 Mode Kebisingan</div>
-      <div class="feature-desc">Tenang / Normal / Bising. Setiap mode menyesuaikan kepekaan mikrofon dan jeda antarkalimat dengan lingkungan Anda.</div>
+      <div class="feature-title">Tanpa pegang ponsel, layar mati</div>
+      <div class="feature-desc">Nyalakan, kunci ponsel, lalu simpan. Terjemahan tetap terdengar di earphone sementara Anda menatap lawan bicara, bukan layar.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🎧</span>
-      <div class="feature-title">Dukungan Headset Bluetooth</div>
-      <div class="feature-desc">Bicara ke mikrofon ponsel, dengarkan terjemahan di earphone. Hanya Anda yang mendengarnya, tanpa perlu menyalakan speaker di depan orang banyak.</div>
+      <div class="feature-title">Bisa dengan earphone Anda</div>
+      <div class="feature-desc">AirPods atau earphone Bluetooth apa saja. Hanya Anda yang mendengar terjemahannya, jadi tidak mengganggu orang di sekitar.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">⚡</span>
-      <div class="feature-title">Streaming Real-Time</div>
-      <div class="feature-desc">Suara dikirim tanpa putus, dan terjemahan muncul kata demi kata selagi orang berbicara. Tak perlu menunggu kalimatnya selesai.</div>
+      <div class="feature-title">Mengikuti lawan bicara</div>
+      <div class="feature-desc">Di mode “Obrolan singkat” dan “Obrolan panjang”, terjemahan muncul beberapa detik setelah tiap kalimat. Untuk kuliah dan rapat, aplikasi menunggu bagian yang lebih panjang agar terjemahannya lebih akurat.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🌐</span>
@@ -806,8 +805,8 @@
     </div>
     <div class="feature-card">
       <span class="feature-icon">🛸</span>
-      <div class="feature-title">Tombol Mode</div>
-      <div class="feature-desc">MEET / CHAT / TALK: setiap tombol mengingat pengaturan audio Anda untuk situasi yang berbeda. Cukup sekali ketuk untuk berganti.</div>
+      <div class="feature-title">Tiga mode untuk situasi nyata</div>
+      <div class="feature-desc">“Obrolan singkat” untuk tanya-jawab, “Obrolan panjang” saat seseorang menjelaskan panjang lebar, dan mode khusus untuk kuliah dan rapat. Ganti dengan satu ketukan.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🔒</span>
@@ -852,7 +851,7 @@
     </div>
     <div class="tech-item">
       <div class="tech-dot"></div>
-      <div><div class="tech-name">Streaming Real-Time</div><div class="tech-role">Kata demi kata, tanpa jeda</div></div>
+      <div><div class="tech-name">Terjemahan per kalimat</div><div class="tech-role">Beberapa detik setelah pembicara</div></div>
     </div>
     <div class="tech-item">
       <div class="tech-dot"></div>
@@ -1020,7 +1019,7 @@ const observer = new IntersectionObserver(entries => {
 reveals.forEach(r => observer.observe(r));
 
 // Mode chips with descriptions
-const modeData = [["Untuk rapat, kuliah, dan presentasi.", "Mode paling akurat, memahami konteks.", "Paling pas di ruangan tenang dan konferensi."], ["Untuk pertanyaan singkat dan obrolan cepat.", "Terjemahan hampir tanpa jeda.", "Di toko, di loket, sambil beraktivitas."], ["Untuk mengobrol langsung dengan beberapa orang.", "Tahu siapa yang sedang bicara.", "Menerjemahkan setiap orang begitu mereka bicara."]];
+const modeData = [["Pertanyaan dan jawaban singkat, logat apa pun: beli tiket, apotek, kasir.", "Terjemahan dalam 2–3 dtk"], ["Saat seseorang menjelaskan atau bercerita panjang lebar: dokter, rekan kerja, instruksi di tempat kerja. Bisa juga dengan beberapa orang.", "Sambil bicara, 3–5 dtk"], ["Satu orang berbicara lama: kuliah, pertemuan, khotbah. Terjemahan paling akurat.", "Per bagian, tiap 10–30 dtk"]];
 
 const chips = document.querySelectorAll('.mode-chip');
 const descEl = document.getElementById('modeDesc');

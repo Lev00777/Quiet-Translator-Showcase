@@ -24,39 +24,24 @@
   "video2_title": "Pe drum",
   "video2_desc": "Un șofer de camion se lovește de bariera de limbă la un depozit.",
   "video_fallback": "Browserul tău nu acceptă video HTML5.",
-  "mode_meet": [
-    "Pentru ședințe, cursuri și prezentări.",
-    "Cel mai precis mod, înțelege contextul.",
-    "Cel mai bun în săli liniștite și la conferințe."
-  ],
-  "mode_chat": [
-    "Pentru întrebări scurte și răspunsuri rapide.",
-    "Traducere aproape fără întârziere.",
-    "La magazin, la ghișeu, din mers."
-  ],
-  "mode_talk": [
-    "Pentru o discuție cu mai multe persoane.",
-    "Recunoaște cine vorbește.",
-    "Traduce pe fiecare imediat ce începe să vorbească."
-  ],
   "div_context": "CONTEXT",
   "problem_label": "PROBLEMA",
-  "problem_title": "În atâta zgomot nu se mai aude nimeni",
-  "problem_text": "Utilaje grele, zumzet continuu, hale aglomerate: în asemenea condiții echipa abia se mai poate înțelege. Aplicațiile obișnuite de traducere nu fac față. Nu pot separa vocea de zgomot, iar în producție nimeni nu are timp să aștepte sfârșitul fiecărei fraze.",
+  "problem_title": "Auzi fiecare cuvânt, dar îți scapă sensul",
+  "problem_text": "Medicul îți explică tratamentul. Șeful prezintă noul program. Profesoara îți vorbește despre copilul tău. Dai din cap, prinzi câteva cuvinte și speri să înțelegi restul mai târziu. Să scrii într-un traducător în mijlocul conversației nu se poate, iar să ceri mereu să ți se repete obosește repede.",
   "solution_label": "SOLUȚIA",
-  "solution_title": "Procesare audio în două etape",
-  "solution_text": "Quiet Translator alege singur microfonul potrivit și filtrează zgomotul de fundal. Vorbește în microfonul principal, iar traducerea o auzi în cască, fără să-i deranjezi pe cei din jur.",
+  "solution_title": "Traducerea direct în cască",
+  "solution_text": "Pornește Quiet Translator, pune telefonul în buzunar și ascultă. Aplicația îl aude pe cel care vorbește și îți spune traducerea la ureche, cu textul pe ecran dacă vrei să verifici un cuvânt. Fără să scrii și fără să dai telefonul din mână în mână.",
   "div_features": "FUNCȚII",
-  "f1_title": "3 moduri pentru zgomot",
-  "f1_desc": "Liniște / Normal / Zgomot. Fiecare mod potrivește sensibilitatea microfonului și pauzele dintre fraze cu locul în care ești.",
-  "f2_title": "Căști Bluetooth",
-  "f2_desc": "Vorbește în microfonul telefonului și ascultă traducerea în cască. O auzi doar tu, fără să pornești difuzorul în fața tuturor.",
-  "f3_title": "Traducere pe loc",
-  "f3_desc": "Sunetul circulă fără pauze, iar traducerea apare cuvânt cu cuvânt, cât timp cineva vorbește. Nu trebuie să aștepți sfârșitul frazei.",
+  "f1_title": "Mâini libere, ecran stins",
+  "f1_desc": "Pornește aplicația, blochează telefonul și pune-l deoparte. Traducerea se aude în continuare în cască, iar tu te uiți la om, nu la ecran.",
+  "f2_title": "Merge cu căștile tale",
+  "f2_desc": "AirPods sau orice căști Bluetooth. Doar tu auzi traducerea, așa că nu deranjezi pe nimeni.",
+  "f3_title": "Ține pasul cu vorbitorul",
+  "f3_desc": "În „Discuție scurtă” și „Discuție lungă”, traducerea vine la câteva secunde după fiecare frază. La cursuri și ședințe, aplicația așteaptă fragmente mai lungi ca să traducă mai precis.",
   "f4_title": "Peste 20 de limbi",
   "f4_desc": "Engleză, Arabă, Bengaleză, Chineză (mandarină), Cehă, Neerlandeză, Franceză, Germană, Greacă, Ebraică, Hindi, Indoneziană, Italiană, Japoneză, Coreeană, Malayalam, Persană, Poloneză, Portugheză, Română, Rusă, Spaniolă, Tagalog, Thailandeză, Turcă, Ucraineană, Urdu, Vietnameză.",
-  "f5_title": "Butoane de mod",
-  "f5_desc": "MEET / CHAT / TALK: fiecare buton ține minte setările tale de sunet pentru o anumită situație. Schimbi modul cu o singură atingere.",
+  "f5_title": "Trei moduri pentru situații reale",
+  "f5_desc": "„Discuție scurtă” pentru întrebări și răspunsuri, „Discuție lungă” când cineva îți explică ceva pe larg, plus un mod separat pentru cursuri și ședințe. Schimbi dintr-o atingere.",
   "f6_title": "Fără înregistrări pe serverele noastre",
   "f6_desc": "Vorbirea este procesată în timp real pentru a afișa traducerea. Nu păstrăm pe serverele noastre înregistrări, transcrieri sau istoricul conversațiilor.",
   "screens_label": "INTERFAȚĂ",
@@ -69,8 +54,8 @@
   "t2_role": "Înțelege contextul, sună natural",
   "t3_name": "Proxy securizat în cloud",
   "t3_role": "Fără păstrarea înregistrărilor și transcrierilor",
-  "t4_name": "Transmisie în timp real",
-  "t4_role": "Cuvânt cu cuvânt, fără întârziere",
+  "t4_name": "Traducere frază cu frază",
+  "t4_role": "La câteva secunde după vorbitor",
   "t5_name": "Optimizat pentru telefon",
   "t5_role": "Creat pentru iOS și Android",
   "t6_name": "Criptat în tranzit",
@@ -86,5 +71,24 @@
   "foot_delete": "Șterge contul",
   "foot_contact": "Contact",
   "foot_copy": "Toate drepturile rezervate · Apple, App Store și Android sunt mărci comerciale ale deținătorilor lor.",
-  "legal_note": "Documentele legale sunt disponibile în limba engleză."
+  "legal_note": "Documentele legale sunt disponibile în limba engleză.",
+  "mode_names": [
+    "Discuție scurtă",
+    "Discuție lungă",
+    "Curs, ședință"
+  ],
+  "mode_lines": [
+    [
+      "Întrebări și răspunsuri scurte, orice accent: un bilet, farmacia, casa de marcat.",
+      "Traducere în 2–3 s"
+    ],
+    [
+      "Când cineva îți explică sau îți povestește ceva pe larg: medicul, un coleg, instrucțiuni la muncă. Merge și cu mai multe persoane.",
+      "Pe măsură ce vorbește, 3–5 s"
+    ],
+    [
+      "O singură persoană vorbește mult timp: un curs, o ședință, o predică. Cea mai precisă traducere.",
+      "Pe blocuri, la fiecare 10–30 s"
+    ]
+  ]
 }

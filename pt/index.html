@@ -750,15 +750,14 @@
   </div>
 
   <div class="modes" style="margin-top:48px;" id="modeChips">
-    <div class="mode-chip active" data-mode="0">MEET</div>
-    <div class="mode-chip" data-mode="1">CHAT</div>
-    <div class="mode-chip" data-mode="2">TALK</div>
+    <div class="mode-chip active" data-mode="0">Conversa rápida</div>
+    <div class="mode-chip" data-mode="1">Conversa longa</div>
+    <div class="mode-chip" data-mode="2">Aula, reunião</div>
   </div>
   <div class="mode-desc">
     <div class="mode-desc-text visible" id="modeDesc">
-      Para reuniões, aulas e palestras.<br>
-      O modo mais preciso: entende o contexto.<br>
-      Ideal em salas silenciosas e conferências.
+      Perguntas e respostas curtas, qualquer sotaque: comprar uma passagem, a farmácia, o caixa.<br>
+      Tradução em 2–3 s
     </div>
   </div>
 </section>
@@ -769,12 +768,12 @@
   <br><br>
   <div class="two-col reveal">
     <div class="problem-card" data-label="⚠ O PROBLEMA">
-      <h3>Com tanto barulho, ninguém se entende</h3>
-      <p>Máquinas pesadas, zumbido sem parar e galpões lotados: assim fica quase impossível a equipe se entender. Os apps de tradução comuns não dão conta. Não conseguem separar a voz do barulho, e na linha de produção ninguém pode esperar cada frase terminar.</p>
+      <h3>Você ouve cada palavra, mas não entende o sentido</h3>
+      <p>O médico explica o tratamento. O seu chefe passa a nova escala. A professora fala sobre o seu filho. Você concorda com a cabeça, pega uma palavra aqui e outra ali e espera entender o resto depois. Digitar num tradutor no meio da conversa não dá, e pedir para repetirem cansa rápido.</p>
     </div>
     <div class="solution-card" data-label="✦ A SOLUÇÃO">
-      <h3>Processamento de áudio em duas fases</h3>
-      <p>O Quiet Translator escolhe o microfone certo e filtra o ruído de fundo. Fale no microfone principal e ouça a tradução no seu fone, sem incomodar ninguém.</p>
+      <h3>A tradução direto no seu fone</h3>
+      <p>Abra o Quiet Translator, guarde o celular no bolso e escute. O app ouve quem está falando e fala a tradução no seu ouvido, com o texto na tela se quiser conferir uma palavra. Sem digitar e sem passar o celular de mão em mão.</p>
     </div>
   </div>
 </section>
@@ -786,18 +785,18 @@
   <div class="features-grid reveal">
     <div class="feature-card">
       <span class="feature-icon">🔊</span>
-      <div class="feature-title">3 modos de ruído</div>
-      <div class="feature-desc">Silêncio / Normal / Barulho. Cada modo ajusta a sensibilidade do microfone e as pausas entre as frases ao seu ambiente.</div>
+      <div class="feature-title">Mãos livres, tela apagada</div>
+      <div class="feature-desc">Abra, bloqueie o celular e guarde. A tradução continua tocando no fone enquanto você olha para a pessoa, não para a tela.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🎧</span>
-      <div class="feature-title">Suporte a fones Bluetooth</div>
-      <div class="feature-desc">Fale no microfone do celular e ouça a tradução no fone. Só você escuta: nada de viva-voz no último volume na frente dos outros.</div>
+      <div class="feature-title">Funciona com seus fones</div>
+      <div class="feature-desc">AirPods ou qualquer fone Bluetooth. Só você ouve a tradução, então ninguém ao redor é incomodado.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">⚡</span>
-      <div class="feature-title">Tradução em tempo real</div>
-      <div class="feature-desc">O áudio é transmitido sem parar e a tradução aparece palavra por palavra enquanto a pessoa fala, sem esperar a frase terminar.</div>
+      <div class="feature-title">Acompanha quem está falando</div>
+      <div class="feature-desc">Em “Conversa rápida” e “Conversa longa”, a tradução chega poucos segundos depois de cada frase. Em aulas e reuniões, o app espera trechos mais longos para traduzir com mais precisão.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🌐</span>
@@ -806,8 +805,8 @@
     </div>
     <div class="feature-card">
       <span class="feature-icon">🛸</span>
-      <div class="feature-title">Botões de modo</div>
-      <div class="feature-desc">MEET / CHAT / TALK: cada botão guarda suas configurações de áudio para uma situação diferente. É só tocar para trocar.</div>
+      <div class="feature-title">Três modos para situações reais</div>
+      <div class="feature-desc">“Conversa rápida” para perguntas e respostas, “Conversa longa” quando alguém explica algo com detalhes, e um modo próprio para aulas e reuniões. Troque com um toque.</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🔒</span>
@@ -852,7 +851,7 @@
     </div>
     <div class="tech-item">
       <div class="tech-dot"></div>
-      <div><div class="tech-name">Transmissão em tempo real</div><div class="tech-role">Palavra por palavra, sem atraso</div></div>
+      <div><div class="tech-name">Tradução frase a frase</div><div class="tech-role">Poucos segundos depois de quem fala</div></div>
     </div>
     <div class="tech-item">
       <div class="tech-dot"></div>
@@ -1020,7 +1019,7 @@ const observer = new IntersectionObserver(entries => {
 reveals.forEach(r => observer.observe(r));
 
 // Mode chips with descriptions
-const modeData = [["Para reuniões, aulas e palestras.", "O modo mais preciso: entende o contexto.", "Ideal em salas silenciosas e conferências."], ["Para perguntas rápidas e frases curtas.", "Tradução quase sem espera.", "Na loja, no balcão, na correria do dia."], ["Para conversas com várias pessoas.", "Reconhece quem está falando.", "Traduz cada um assim que começa a falar."]];
+const modeData = [["Perguntas e respostas curtas, qualquer sotaque: comprar uma passagem, a farmácia, o caixa.", "Tradução em 2–3 s"], ["Quando alguém explica ou conta algo em detalhe: o médico, um colega, instruções no trabalho. Até com várias pessoas.", "Enquanto falam, 3–5 s"], ["Uma pessoa fala por muito tempo: aula, reunião, culto. A tradução mais precisa.", "Em blocos, a cada 10–30 s"]];
 
 const chips = document.querySelectorAll('.mode-chip');
 const descEl = document.getElementById('modeDesc');

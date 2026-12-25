@@ -24,39 +24,24 @@
   "video2_title": "Di Jalan",
   "video2_desc": "Seorang sopir truk menghadapi hambatan bahasa di gudang.",
   "video_fallback": "Browser Anda tidak mendukung video HTML5.",
-  "mode_meet": [
-    "Untuk rapat, kuliah, dan presentasi.",
-    "Mode paling akurat, memahami konteks.",
-    "Paling pas di ruangan tenang dan konferensi."
-  ],
-  "mode_chat": [
-    "Untuk pertanyaan singkat dan obrolan cepat.",
-    "Terjemahan hampir tanpa jeda.",
-    "Di toko, di loket, sambil beraktivitas."
-  ],
-  "mode_talk": [
-    "Untuk mengobrol langsung dengan beberapa orang.",
-    "Tahu siapa yang sedang bicara.",
-    "Menerjemahkan setiap orang begitu mereka bicara."
-  ],
   "div_context": "KONTEKS",
   "problem_label": "MASALAHNYA",
-  "problem_title": "Di Tengah Bising, Komunikasi Lumpuh",
-  "problem_text": "Mesin berat, dengung tanpa henti, dan lantai pabrik yang padat membuat tim nyaris tak bisa berkomunikasi. Aplikasi terjemahan biasa tidak sanggup di sini. Suara tidak bisa dipisahkan dari bising, dan di lini produksi tak ada waktu untuk menunggu setiap kalimat selesai.",
+  "problem_title": "Anda mendengar setiap kata, tapi tidak menangkap maksudnya",
+  "problem_text": "Dokter menjelaskan pengobatan Anda. Atasan membahas jadwal kerja baru. Guru bercerita tentang anak Anda. Anda mengangguk, menangkap beberapa kata, dan berharap bisa memahami sisanya nanti. Mengetik di aplikasi penerjemah di tengah obrolan jelas tidak mungkin, dan terus minta diulang cepat bikin capek.",
   "solution_label": "SOLUSINYA",
-  "solution_title": "Pemrosesan Audio Dua Tahap",
-  "solution_text": "Quiet Translator memilih mikrofon yang tepat dan menyaring bising di sekitar. Bicaralah ke mikrofon utama dan dengarkan terjemahannya di earphone, tanpa mengganggu orang lain.",
+  "solution_title": "Terjemahan langsung di earphone Anda",
+  "solution_text": "Nyalakan Quiet Translator, masukkan ponsel ke saku, lalu dengarkan. Aplikasi mendengar lawan bicara dan membacakan terjemahannya di telinga Anda, dengan teks di layar kalau ingin mengecek satu kata. Tanpa mengetik, tanpa oper-oper ponsel.",
   "div_features": "FITUR",
-  "f1_title": "3 Mode Kebisingan",
-  "f1_desc": "Tenang / Normal / Bising. Setiap mode menyesuaikan kepekaan mikrofon dan jeda antarkalimat dengan lingkungan Anda.",
-  "f2_title": "Dukungan Headset Bluetooth",
-  "f2_desc": "Bicara ke mikrofon ponsel, dengarkan terjemahan di earphone. Hanya Anda yang mendengarnya, tanpa perlu menyalakan speaker di depan orang banyak.",
-  "f3_title": "Streaming Real-Time",
-  "f3_desc": "Suara dikirim tanpa putus, dan terjemahan muncul kata demi kata selagi orang berbicara. Tak perlu menunggu kalimatnya selesai.",
+  "f1_title": "Tanpa pegang ponsel, layar mati",
+  "f1_desc": "Nyalakan, kunci ponsel, lalu simpan. Terjemahan tetap terdengar di earphone sementara Anda menatap lawan bicara, bukan layar.",
+  "f2_title": "Bisa dengan earphone Anda",
+  "f2_desc": "AirPods atau earphone Bluetooth apa saja. Hanya Anda yang mendengar terjemahannya, jadi tidak mengganggu orang di sekitar.",
+  "f3_title": "Mengikuti lawan bicara",
+  "f3_desc": "Di mode “Obrolan singkat” dan “Obrolan panjang”, terjemahan muncul beberapa detik setelah tiap kalimat. Untuk kuliah dan rapat, aplikasi menunggu bagian yang lebih panjang agar terjemahannya lebih akurat.",
   "f4_title": "20+ Bahasa",
   "f4_desc": "Inggris, Arab, Bengali, Mandarin, Ceko, Belanda, Prancis, Jerman, Yunani, Ibrani, Hindi, Indonesia, Italia, Jepang, Korea, Malayalam, Persia, Polandia, Portugis, Rumania, Rusia, Spanyol, Tagalog, Thai, Turki, Ukraina, Urdu, Vietnam.",
-  "f5_title": "Tombol Mode",
-  "f5_desc": "MEET / CHAT / TALK: setiap tombol mengingat pengaturan audio Anda untuk situasi yang berbeda. Cukup sekali ketuk untuk berganti.",
+  "f5_title": "Tiga mode untuk situasi nyata",
+  "f5_desc": "“Obrolan singkat” untuk tanya-jawab, “Obrolan panjang” saat seseorang menjelaskan panjang lebar, dan mode khusus untuk kuliah dan rapat. Ganti dengan satu ketukan.",
   "f6_title": "Tanpa Rekaman di Server Kami",
   "f6_desc": "Ucapan diproses secara langsung untuk menampilkan terjemahan. Kami tidak menyimpan rekaman, transkrip, atau riwayat percakapan di server kami.",
   "screens_label": "TAMPILAN APLIKASI",
@@ -69,8 +54,8 @@
   "t2_role": "Memahami konteks, hasil alami",
   "t3_name": "Proxy Cloud Aman",
   "t3_role": "Tidak ada rekaman atau transkrip yang disimpan",
-  "t4_name": "Streaming Real-Time",
-  "t4_role": "Kata demi kata, tanpa jeda",
+  "t4_name": "Terjemahan per kalimat",
+  "t4_role": "Beberapa detik setelah pembicara",
   "t5_name": "Dioptimalkan untuk Ponsel",
   "t5_role": "Dirancang untuk iOS dan Android",
   "t6_name": "Terenkripsi Saat Dikirim",
@@ -86,5 +71,24 @@
   "foot_delete": "Hapus Akun",
   "foot_contact": "Kontak",
   "foot_copy": "Hak cipta dilindungi · Apple, App Store, dan Android adalah merek dagang dari pemiliknya masing-masing.",
-  "legal_note": "Dokumen hukum tersedia dalam bahasa Inggris."
+  "legal_note": "Dokumen hukum tersedia dalam bahasa Inggris.",
+  "mode_names": [
+    "Obrolan singkat",
+    "Obrolan panjang",
+    "Kuliah, pertemuan"
+  ],
+  "mode_lines": [
+    [
+      "Pertanyaan dan jawaban singkat, logat apa pun: beli tiket, apotek, kasir.",
+      "Terjemahan dalam 2–3 dtk"
+    ],
+    [
+      "Saat seseorang menjelaskan atau bercerita panjang lebar: dokter, rekan kerja, instruksi di tempat kerja. Bisa juga dengan beberapa orang.",
+      "Sambil bicara, 3–5 dtk"
+    ],
+    [
+      "Satu orang berbicara lama: kuliah, pertemuan, khotbah. Terjemahan paling akurat.",
+      "Per bagian, tiap 10–30 dtk"
+    ]
+  ]
 }

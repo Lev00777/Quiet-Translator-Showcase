@@ -753,15 +753,14 @@
   </div>
 
   <div class="modes" style="margin-top:48px;" id="modeChips">
-    <div class="mode-chip active" data-mode="0">MEET</div>
-    <div class="mode-chip" data-mode="1">CHAT</div>
-    <div class="mode-chip" data-mode="2">TALK</div>
+    <div class="mode-chip active" data-mode="0">快速对话</div>
+    <div class="mode-chip" data-mode="1">长对话</div>
+    <div class="mode-chip" data-mode="2">讲座、会议</div>
   </div>
   <div class="mode-desc">
     <div class="mode-desc-text visible" id="modeDesc">
-      适合会议、讲座和演讲。<br>
-      精度最高，能结合上下文理解。<br>
-      在安静的会议室里效果最好。
+      提问和简短回答，口音再重也能懂：买票、药店、收银台。<br>
+      2–3 秒出译文
     </div>
   </div>
 </section>
@@ -772,12 +771,12 @@
   <br><br>
   <div class="two-col reveal">
     <div class="problem-card" data-label="⚠ 问题">
-      <h3>噪音这么大，谁也听不清谁</h3>
-      <p>重型机械轰鸣不断，车间里人来人往，团队之间几乎无法沟通。普通翻译应用在这里无能为力：既分不清人声和噪音，生产线上也没人有时间等一句话说完再翻译。</p>
+      <h3>每个字都听见了，意思却没听懂</h3>
+      <p>医生在讲你的治疗方案，经理在说新的排班，老师在聊你的孩子。你一边点头，一边抓住几个词，指望事后再慢慢弄明白。聊到一半掏出翻译软件打字不现实，总请别人重复一遍，大家都会累。</p>
     </div>
     <div class="solution-card" data-label="✦ 解决方案">
-      <h3>两阶段音频处理</h3>
-      <p>Quiet Translator 会自动选用合适的麦克风，并滤掉周围的噪音。对着主麦克风说话，在耳机里听译文，不打扰身边任何人。</p>
+      <h3>译文直接传进耳机</h3>
+      <p>打开 Quiet Translator，把手机放进口袋，专心听就行。应用会听对方说话，把译文念到你耳朵里；想确认某个词时，屏幕上也有文字。不用打字，也不用把手机递来递去。</p>
     </div>
   </div>
 </section>
@@ -789,18 +788,18 @@
   <div class="features-grid reveal">
     <div class="feature-card">
       <span class="feature-icon">🔊</span>
-      <div class="feature-title">3 种噪音模式</div>
-      <div class="feature-desc">安静 / 普通 / 嘈杂。每种模式都会根据你所处的环境，调整麦克风灵敏度和句间停顿。</div>
+      <div class="feature-title">解放双手，熄屏可用</div>
+      <div class="feature-desc">打开应用，锁屏，把手机收起来。译文继续在耳机里播放，你看着对方，而不是盯着屏幕。</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🎧</span>
-      <div class="feature-title">支持蓝牙耳机</div>
-      <div class="feature-desc">对着手机麦克风说话，在耳机里听译文。只有你听得到，不必当着别人开外放。</div>
+      <div class="feature-title">用你自己的耳机</div>
+      <div class="feature-desc">AirPods 或任何蓝牙耳机都可以。只有你听得到译文，不会打扰身边的人。</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">⚡</span>
-      <div class="feature-title">实时流式传输</div>
-      <div class="feature-desc">声音持续传输，对方说话的同时，译文一个词一个词地出现，不用等整句话说完。</div>
+      <div class="feature-title">跟得上对方</div>
+      <div class="feature-desc">在“快速对话”和“长对话”模式下，每句话说完几秒内就有译文。讲座和会议时，应用会等更长的一段再翻译，结果更准确。</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🌐</span>
@@ -809,8 +808,8 @@
     </div>
     <div class="feature-card">
       <span class="feature-icon">🛸</span>
-      <div class="feature-title">模式按钮</div>
-      <div class="feature-desc">MEET / CHAT / TALK：每个按钮都会记住你在不同场景下的音频设置，轻点一下即可切换。</div>
+      <div class="feature-title">三种模式，对应真实场景</div>
+      <div class="feature-desc">“快速对话”适合一问一答，“长对话”适合别人详细讲解，另有一个模式专为讲座和会议。轻点一下即可切换。</div>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🔒</span>
@@ -855,7 +854,7 @@
     </div>
     <div class="tech-item">
       <div class="tech-dot"></div>
-      <div><div class="tech-name">实时流式传输</div><div class="tech-role">逐词呈现，零延迟</div></div>
+      <div><div class="tech-name">逐句翻译</div><div class="tech-role">比说话人晚几秒</div></div>
     </div>
     <div class="tech-item">
       <div class="tech-dot"></div>
@@ -1023,7 +1022,7 @@ const observer = new IntersectionObserver(entries => {
 reveals.forEach(r => observer.observe(r));
 
 // Mode chips with descriptions
-const modeData = [["适合会议、讲座和演讲。", "精度最高，能结合上下文理解。", "在安静的会议室里效果最好。"], ["适合简短问答。", "几乎不用等待。", "商店、柜台、办事途中。"], ["适合多人实时交谈。", "分得清谁在说话。", "谁一开口，就翻译谁。"]];
+const modeData = [["提问和简短回答，口音再重也能懂：买票、药店、收银台。", "2–3 秒出译文"], ["别人详细讲解或讲述时使用：看医生、同事交代、工作说明。多人也可以。", "边说边译，3–5 秒"], ["一个人长时间讲话：讲座、会议、布道。翻译最准确。", "分段翻译，每 10–30 秒"]];
 
 const chips = document.querySelectorAll('.mode-chip');
 const descEl = document.getElementById('modeDesc');

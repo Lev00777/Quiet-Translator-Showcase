@@ -19,39 +19,24 @@
   "video2_title": "Sa Kalsada",
   "video2_desc": "Isang truck driver ang nahirapan sa wika sa isang bodega.",
   "video_fallback": "Hindi sinusuportahan ng browser mo ang HTML5 video.",
-  "mode_meet": [
-    "Para sa meeting, lecture at talk.",
-    "Pinakatumpak na mode, naiintindihan ang konteksto.",
-    "Pinakamainam sa tahimik na kuwarto at conference."
-  ],
-  "mode_chat": [
-    "Para sa maiikling tanong at mabilisang sagot.",
-    "Halos walang delay ang salin.",
-    "Sa tindahan, sa counter, kahit nagmamadali."
-  ],
-  "mode_talk": [
-    "Para sa live na usapan ng ilang tao.",
-    "Natutukoy kung sino ang nagsasalita.",
-    "Isinasalin ang bawat isa habang nagsasalita."
-  ],
   "div_context": "KONTEKSTO",
   "problem_label": "ANG PROBLEMA",
-  "problem_title": "Ingay ng Pabrika, Lunod ang Usapan",
-  "problem_text": "Dagundong ng makina, tuloy-tuloy na ugong at siksikang factory floor: halos imposibleng mag-usap ang team sa ganitong lugar. Bigo rito ang karaniwang translation apps. Hindi nila maihiwalay ang boses sa ingay, at sa production line, walang oras para hintaying matapos ang bawat pangungusap.",
+  "problem_title": "Naririnig Mo ang Bawat Salita, Pero Hindi ang Ibig Sabihin",
+  "problem_text": "Ipinapaliwanag ng doktor ang gamutan mo. Ipinapaliwanag ng manager ang bagong schedule. Kinakausap ka ng teacher tungkol sa anak mo. Tumatango ka, nakakahuli ng ilang salita, at umaasang maiintindihan mo rin ang iba mamaya. Hindi puwedeng mag-type sa translator sa gitna ng usapan, at nakakapagod ding paulit-ulit na magpaulit.",
   "solution_label": "ANG SOLUSYON",
-  "solution_title": "Audio Processing sa Dalawang Hakbang",
-  "solution_text": "Ang Quiet Translator mismo ang pumipili ng tamang mikropono at nagbabawas ng ingay sa paligid. Magsalita sa main mic ng phone at pakinggan ang salin sa earphone mo, nang hindi naiistorbo ang mga tao sa paligid.",
+  "solution_title": "Salin Diretso sa Earphone Mo",
+  "solution_text": "Buksan ang Quiet Translator, ibulsa ang phone, at makinig. Naririnig ng app ang nagsasalita at binabasa ang salin sa tainga mo, at nasa screen ang text kung gusto mong i-check ang isang salita. Walang type-type, walang pasahan ng phone.",
   "div_features": "FEATURES",
-  "f1_title": "3 Mode para sa Ingay",
-  "f1_desc": "Tahimik / Normal / Maingay. Ina-adjust ng bawat mode ang sensitivity ng mic at ang pagitan ng mga pangungusap ayon sa lugar mo.",
-  "f2_title": "Suporta sa Bluetooth Headset",
-  "f2_desc": "Magsalita sa mic ng phone, pakinggan ang salin sa earphone. Ikaw lang ang nakakarinig, kaya hindi mo kailangang i-loudspeaker sa harap ng iba.",
-  "f3_title": "Real-time na Salin",
-  "f3_desc": "Tuloy-tuloy na ipinapadala ang audio, at lumalabas ang salin salita kada salita habang nagsasalita pa ang kausap mo. Hindi mo na kailangang hintaying matapos ang pangungusap.",
+  "f1_title": "Hands-Free, Patay ang Screen",
+  "f1_desc": "Buksan, i-lock ang phone, at itabi. Tuloy ang salin sa earphone habang nakatingin ka sa kausap mo, hindi sa screen.",
+  "f2_title": "Gamit ang Sarili Mong Earphones",
+  "f2_desc": "AirPods o kahit anong Bluetooth earphones. Ikaw lang ang nakakarinig ng salin, kaya walang naiistorbo sa paligid.",
+  "f3_title": "Nakakasabay sa Nagsasalita",
+  "f3_desc": "Sa “Mabilis na usapan” at “Mahabang usapan”, dumarating ang salin ilang segundo pagkatapos ng bawat pangungusap. Sa lecture at meeting, hinihintay ng app ang mas mahahabang bahagi para mas tumpak ang salin.",
   "f4_title": "Mahigit 20 Wika",
   "f4_desc": "Ingles, Arabe, Bengali, Tsino (Mandarin), Czech, Dutch, Pranses, Aleman, Griyego, Hebreo, Hindi, Indonesian, Italyano, Hapon, Koreano, Malayalam, Persian, Polish, Portuges, Romanian, Ruso, Espanyol, Tagalog, Thai, Turko, Ukrainian, Urdu at Vietnamese.",
-  "f5_title": "Mga Mode Button",
-  "f5_desc": "MEET / CHAT / TALK: tinatandaan ng bawat button ang audio settings mo para sa bawat sitwasyon. Isang tap lang para lumipat.",
+  "f5_title": "Tatlong Mode para sa Totoong Sitwasyon",
+  "f5_desc": "“Mabilis na usapan” para sa tanong at sagot, “Mahabang usapan” kapag may nagpapaliwanag nang mahaba, at hiwalay na mode para sa lecture at meeting. Isang tap lang para lumipat.",
   "f6_title": "Walang Recording sa Aming mga Server",
   "f6_desc": "Pinoproseso ang boses nang real time para maipakita ang salin. Hindi kami nagtatago ng recording, transcript o history ng usapan sa aming mga server.",
   "screens_label": "ITSURA NG APP",
@@ -64,8 +49,8 @@
   "t2_role": "Naiintindihan ang konteksto, natural ang dating",
   "t3_name": "Secure na Cloud Proxy",
   "t3_role": "Walang tinatagong recording o transcript",
-  "t4_name": "Real-time Streaming",
-  "t4_role": "Salita kada salita, walang hintayan",
+  "t4_name": "Salin Kada Pangungusap",
+  "t4_role": "Ilang segundo pagkatapos ng nagsasalita",
   "t5_name": "Ginawa para sa Mobile",
   "t5_role": "Para sa iOS at Android",
   "t6_name": "Naka-encrypt Habang Ipinapadala",
@@ -81,5 +66,24 @@
   "foot_delete": "I-delete ang Account",
   "foot_contact": "Makipag-ugnayan",
   "foot_copy": "Lahat ng karapatan ay nakalaan · Ang Apple, App Store at Android ay mga trademark ng kani-kanilang may-ari.",
-  "legal_note": "Nasa English ang mga legal na dokumento."
+  "legal_note": "Nasa English ang mga legal na dokumento.",
+  "mode_names": [
+    "Mabilis na usapan",
+    "Mahabang usapan",
+    "Lecture, meeting"
+  ],
+  "mode_lines": [
+    [
+      "Mga tanong at maiikling sagot, kahit anong accent: pagbili ng ticket, botika, counter.",
+      "Salin sa loob ng 2–3 s"
+    ],
+    [
+      "Kapag may nagpapaliwanag o nagkukuwento nang mahaba: doktor, katrabaho, instructions sa trabaho. Okay din kahit ilang tao.",
+      "Habang nagsasalita, 3–5 s"
+    ],
+    [
+      "Isang tao ang matagal na nagsasalita: lecture, meeting, sermon. Pinakatumpak na salin.",
+      "Pa-block, bawat 10–30 s"
+    ]
+  ]
 }
