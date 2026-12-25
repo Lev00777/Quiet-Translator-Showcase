@@ -212,6 +212,8 @@ def build_page(template, code, strings):
             for i, n in enumerate(strings["mode_names"])
         ),
         "promo_card": promo_card,
+        # First screenshot: localized store screenshot img/screens/shot1_<code>.jpg, English if missing.
+        "shot1": f"img/screens/shot1_{code if (ROOT / 'img' / 'screens' / f'shot1_{code}.jpg').exists() else 'en'}.jpg",
         "video_strip_class": strip_class,
         "legal_note": f'<p class="legal-note">{esc(legal)}</p>' if legal else "",
     }
