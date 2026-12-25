@@ -355,6 +355,7 @@
     background: #060e1a;
   }
   .screenshot-frame:hover { transform: translateY(-8px) scale(1.02); box-shadow: 0 20px 60px rgba(0,229,255,.15); }
+  .screenshot-frame.shot-hero { width: 200px; height: 435px; }
   .screenshot-frame img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: top; }
 
   /* ── TECH STACK ── */
@@ -733,7 +734,7 @@
     <h2 class="section-title">{{screens_title}}</h2>
   </div>
   <div class="screenshots-scroll reveal">
-    <div class="screenshot-frame"><img src="{{base}}screen-main.png" alt="{{screen_alt}} 1" loading="lazy"></div>
+    <div class="screenshot-frame shot-hero"><img src="{{base}}{{shot1}}" alt="{{screen_alt}} 1" width="402" height="874" loading="lazy"></div>
     <div class="screenshot-frame"><img src="{{base}}screen-languages.png" alt="{{screen_alt}} 2" loading="lazy"></div>
     <div class="screenshot-frame"><img src="{{base}}screen-006.png" alt="{{screen_alt}} 3" loading="lazy"></div>
     <div class="screenshot-frame"><img src="{{base}}screen-settings.png" alt="{{screen_alt}} 4" loading="lazy"></div>
