@@ -163,21 +163,15 @@ def build_page(template, code, strings):
     mode_json = json.dumps([[esc(x) for x in m] for m in modes], ensure_ascii=False).replace("</", "<\\/")
 
     base = "" if code == "en" else "../"
-    promo_card, strip_class = "", ""
-    if (ROOT / "video" / f"promo_{code}.mp4").exists():
-        missing = OPTIONAL_KEYS - set(strings)
-        if missing:
-            sys.exit(f"[{code}] promo video needs keys: {sorted(missing)}")
-        poster = f"video/promo_{code}.jpg" if (ROOT / "video" / f"promo_{code}.jpg").exists() else "quiet-translator-og.png"
-        strip_class = " video-strip"
-        promo_card = (
-            '      <div class="video-card">\n'
-            f'        <video src="{base}video/promo_{code}.mp4" poster="{base}{poster}" controls autoplay muted loop playsinline '
-            f'preload="auto" aria-label="{esc(strings["video0_aria"])}"></video>\n'
-            f'        <h3>{esc(strings["video0_title"])}</h3>\n'
-            f'        <p>{esc(strings["video0_desc"])}</p>\n'
-            "      </div>\n"
-        )
+    # Store preview video (light design): video/preview_<code>.mp4, English if the language has none.
+    vcode = code if (ROOT / "video" / f"preview_{code}.mp4").exists() else "en"
+    strip_class = " video-strip"
+    promo_card = (
+        '      <div class="video-card">\n'
+        f'        <video style="object-fit:cover" src="{base}video/preview_{vcode}.mp4" poster="{base}video/preview_{vcode}.jpg" controls autoplay muted loop playsinline '
+        f'preload="metadata" aria-label="{esc(strings["meta_title"])}"></video>\n'
+        "      </div>\n"
+    )
 
     # Ad images (img/hero/listen_<code>.jpg, bus_<code>.jpg) go first in the strip.
     image_cards = ""
